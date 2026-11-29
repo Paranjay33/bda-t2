@@ -1,0 +1,453 @@
+
+==========================================================================================
+  SPARK APPLICATION STARTED
+==========================================================================================
+Spark version : 4.1.0
+Master        : local[4]
+Spark UI      : http://LAPTOP-KVI318SJ:4040
+
+==========================================================================================
+  TASK 3(a): Schema and structure of the dataset
+==========================================================================================
+root
+ |-- Transaction_ID: string (nullable = true)
+ |-- Product_Name: string (nullable = true)
+ |-- Category: string (nullable = true)
+ |-- Store_Location: string (nullable = true)
+ |-- Quantity_Sold: integer (nullable = true)
+ |-- Unit_Price: double (nullable = true)
+ |-- Transaction_Date: date (nullable = true)
+
+Rows    : 1000
+Columns : 7 -> Transaction_ID, Product_Name, Category, Store_Location, Quantity_Sold, Unit_Price, Transaction_Date
+
+First 10 records:
++--------------+---------------+---------------+--------------+-------------+----------+----------------+
+|Transaction_ID|Product_Name   |Category       |Store_Location|Quantity_Sold|Unit_Price|Transaction_Date|
++--------------+---------------+---------------+--------------+-------------+----------+----------------+
+|TXN00001      |Office Chair   |Furniture      |Chennai       |1            |6787.52   |2025-05-21      |
+|TXN00002      |Washing Machine|Home Appliances|Delhi         |1            |25135.06  |2025-12-13      |
+|TXN00003      |Tea 500g       |Groceries      |Chennai       |15           |235.65    |2025-02-17      |
+|TXN00004      |Washing Machine|Home Appliances|Chennai       |3            |24489.69  |2025-10-15      |
+|TXN00005      |Bookshelf      |Furniture      |Chennai       |3            |4993.27   |2025-08-03      |
+|TXN00006      |Running Shoes  |Clothing       |Bengaluru     |10           |2865.96   |2025-01-04      |
+|TXN00007      |Bookshelf      |Furniture      |Chennai       |2            |4646.64   |2025-03-21      |
+|TXN00008      |Cricket Bat    |Sports         |Delhi         |6            |2024.97   |2025-07-14      |
+|TXN00009      |Men's T-Shirt  |Clothing       |Jammu         |6            |611.43    |2025-01-23      |
+|TXN00010      |Cooking Oil 1L |Groceries      |Delhi         |5            |197.03    |2025-07-13      |
++--------------+---------------+---------------+--------------+-------------+----------+----------------+
+only showing top 10 rows
+Summary statistics (numeric columns):
++-------+------------------+-----------------+
+|summary|     Quantity_Sold|       Unit_Price|
++-------+------------------+-----------------+
+|  count|               996|              996|
+|   mean| 4.819277108433735|8853.502931726905|
+| stddev|5.0566111637960836|12928.42841345642|
+|    min|               -16|           162.32|
+|    max|                25|         60498.99|
++-------+------------------+-----------------+
+
+
+==========================================================================================
+  TASK 3(b): Missing or invalid values
+==========================================================================================
+Null / empty count per column:
++--------------+------------+--------+--------------+-------------+----------+----------------+
+|Transaction_ID|Product_Name|Category|Store_Location|Quantity_Sold|Unit_Price|Transaction_Date|
++--------------+------------+--------+--------------+-------------+----------+----------------+
+|             0|           4|       0|             4|            4|         4|               0|
++--------------+------------+--------+--------------+-------------+----------+----------------+
+
+Rows with missing/invalid values : 20
++--------------+----------------+---------------+--------------+-------------+----------+----------------+
+|Transaction_ID|Product_Name    |Category       |Store_Location|Quantity_Sold|Unit_Price|Transaction_Date|
++--------------+----------------+---------------+--------------+-------------+----------+----------------+
+|TXN00016      |Dry Fruits 1kg  |Groceries      |NULL          |22           |1027.65   |2025-05-06      |
+|TXN00071      |Microwave Oven  |Home Appliances|Chennai       |-2           |9699.18   |2025-06-25      |
+|TXN00093      |Men's T-Shirt   |Clothing       |NULL          |7            |547.48    |2025-12-07      |
+|TXN00206      |Basmati Rice 5kg|Groceries      |Pune          |-16          |587.0     |2025-03-15      |
+|TXN00292      |Winter Jacket   |Clothing       |Chennai       |NULL         |3272.05   |2025-07-14      |
+|TXN00362      |Microwave Oven  |Home Appliances|Kolkata       |-1           |9981.25   |2025-04-08      |
+|TXN00405      |Dry Fruits 1kg  |Groceries      |NULL          |6            |1058.77   |2025-06-13      |
+|TXN00410      |Tea 500g        |Groceries      |Jammu         |NULL         |250.26    |2025-03-23      |
+|TXN00416      |NULL            |Electronics    |Hyderabad     |3            |6795.76   |2025-07-26      |
+|TXN00531      |Mixer Grinder   |Home Appliances|Mumbai        |3            |NULL      |2025-02-11      |
+|TXN00563      |NULL            |Home Appliances|Chennai       |3            |3324.77   |2025-09-09      |
+|TXN00573      |Headphones      |Electronics    |NULL          |2            |1856.74   |2025-07-01      |
+|TXN00601      |Winter Jacket   |Clothing       |Jammu         |NULL         |3285.65   |2025-07-16      |
+|TXN00686      |Bookshelf       |Furniture      |Kolkata       |3            |NULL      |2025-08-20      |
+|TXN00721      |Laptop          |Electronics    |Delhi         |NULL         |55952.7   |2025-03-14      |
+|TXN00744      |Study Table     |Furniture      |Mumbai        |-2           |5948.78   |2025-02-19      |
+|TXN00755      |NULL            |Groceries      |Chennai       |23           |193.21    |2025-09-01      |
+|TXN00799      |NULL            |Furniture      |Hyderabad     |2            |6391.5    |2025-04-24      |
+|TXN00850      |Laptop          |Electronics    |Hyderabad     |2            |NULL      |2025-12-09      |
+|TXN00942      |Microwave Oven  |Home Appliances|Delhi         |3            |NULL      |2025-02-09      |
++--------------+----------------+---------------+--------------+-------------+----------+----------------+
+
+Rows after cleaning : 984 (dropped 16)
+
+==========================================================================================
+  TASK 3(c): Total sales amount for each transaction
+==========================================================================================
++--------------+---------------+-------------+----------+-----------+
+|Transaction_ID|Product_Name   |Quantity_Sold|Unit_Price|Total_Sales|
++--------------+---------------+-------------+----------+-----------+
+|TXN00001      |Office Chair   |1            |6787.52   |6787.52    |
+|TXN00002      |Washing Machine|1            |25135.06  |25135.06   |
+|TXN00003      |Tea 500g       |15           |235.65    |3534.75    |
+|TXN00004      |Washing Machine|3            |24489.69  |73469.07   |
+|TXN00005      |Bookshelf      |3            |4993.27   |14979.81   |
+|TXN00006      |Running Shoes  |10           |2865.96   |28659.6    |
+|TXN00007      |Bookshelf      |2            |4646.64   |9293.28    |
+|TXN00008      |Cricket Bat    |6            |2024.97   |12149.82   |
+|TXN00009      |Men's T-Shirt  |6            |611.43    |3668.58    |
+|TXN00010      |Cooking Oil 1L |5            |197.03    |985.15     |
++--------------+---------------+-------------+----------+-----------+
+only showing top 10 rows
+
+==========================================================================================
+  TASK 3(d): Total revenue generated by each product category
+==========================================================================================
++---------------+-------------+------------+----------+
+|Category       |Total_Revenue|Transactions|Units_Sold|
++---------------+-------------+------------+----------+
+|Electronics    |10313233.09  |220         |561       |
+|Home Appliances|4744058.01   |161         |314       |
+|Furniture      |2800498.73   |125         |245       |
+|Clothing       |1737929.04   |178         |985       |
+|Sports         |1279942.74   |154         |715       |
+|Groceries      |1196889.51   |146         |1959      |
++---------------+-------------+------------+----------+
+
+
+==========================================================================================
+  TASK 3(e): Top five best-selling products (by units sold)
+==========================================================================================
++----------------+---------+----------+---------+
+|Product_Name    |Category |Units_Sold|Revenue  |
++----------------+---------+----------+---------+
+|Dry Fruits 1kg  |Groceries|621       |674813.93|
+|Basmati Rice 5kg|Groceries|535       |348101.14|
+|Cooking Oil 1L  |Groceries|418       |75896.12 |
+|Tea 500g        |Groceries|385       |98078.32 |
+|Men's T-Shirt   |Clothing |262       |158157.17|
++----------------+---------+----------+---------+
+
+Top five products by revenue:
++------------+----------+
+|Product_Name|Revenue   |
++------------+----------+
+|Laptop      |3738252.62|
+|LED TV      |3716563.59|
+|Smartphone  |1795828.03|
+|Refrigerator|1678104.14|
+|Sofa Set    |1580639.40|
++------------+----------+
+
+
+==========================================================================================
+  TASK 3(f): Location-wise revenue
+==========================================================================================
++--------------+-------------+------------+--------------+
+|Store_Location|Total_Revenue|Transactions|Avg_Bill_Value|
++--------------+-------------+------------+--------------+
+|Delhi         |3406924.13   |142         |23992.42      |
+|Pune          |3138701.49   |136         |23078.69      |
+|Hyderabad     |2930154.31   |110         |26637.77      |
+|Kolkata       |2832702.20   |125         |22661.62      |
+|Chennai       |2680777.96   |121         |22155.19      |
+|Jammu         |2572500.03   |127         |20255.91      |
+|Mumbai        |2370830.89   |103         |23017.78      |
+|Bengaluru     |2103453.35   |116         |18133.22      |
+|Unknown       |36506.76     |4           |9126.69       |
++--------------+-------------+------------+--------------+
+
+
+==========================================================================================
+  TASK 3(g): Transactions with Total_Sales > 10,000 INR
+==========================================================================================
+Number of high-value transactions : 496
++--------------+------------+-----------+--------------+-------------+----------+----------------+-----------+
+|Transaction_ID|Product_Name|Category   |Store_Location|Quantity_Sold|Unit_Price|Transaction_Date|Total_Sales|
++--------------+------------+-----------+--------------+-------------+----------+----------------+-----------+
+|TXN00527      |Laptop      |Electronics|Delhi         |4            |58367.84  |2025-04-02      |233471.36  |
+|TXN00702      |Laptop      |Electronics|Hyderabad     |4            |57015.34  |2025-03-30      |228061.36  |
+|TXN00054      |Laptop      |Electronics|Kolkata       |4            |52417.23  |2025-08-21      |209668.92  |
+|TXN00885      |Laptop      |Electronics|Mumbai        |4            |51098.59  |2025-12-10      |204394.36  |
+|TXN00342      |Laptop      |Electronics|Hyderabad     |3            |59739.08  |2025-11-29      |179217.24  |
+|TXN00255      |Laptop      |Electronics|Hyderabad     |3            |58189.83  |2025-05-02      |174569.49  |
+|TXN00583      |Laptop      |Electronics|Bengaluru     |3            |56627.67  |2025-12-13      |169883.01  |
+|TXN00455      |Laptop      |Electronics|Hyderabad     |3            |55747.58  |2025-02-24      |167242.74  |
+|TXN00549      |Laptop      |Electronics|Delhi         |3            |54392.09  |2025-05-19      |163176.27  |
+|TXN00738      |Laptop      |Electronics|Delhi         |3            |52372.4   |2025-02-23      |157117.2   |
+|TXN00297      |Laptop      |Electronics|Jammu         |3            |51390.6   |2025-11-13      |154171.8   |
+|TXN00710      |Laptop      |Electronics|Hyderabad     |3            |50144.5   |2025-08-30      |150433.5   |
+|TXN00992      |LED TV      |Electronics|Delhi         |4            |34973.25  |2025-01-03      |139893.0   |
+|TXN00660      |LED TV      |Electronics|Kolkata       |4            |34899.3   |2025-09-25      |139597.2   |
+|TXN00460      |LED TV      |Electronics|Hyderabad     |4            |34092.73  |2025-09-21      |136370.92  |
++--------------+------------+-----------+--------------+-------------+----------+----------------+-----------+
+only showing top 15 rows
+
+==========================================================================================
+  TASK 4: Grouping, aggregation, sorting and filtering
+==========================================================================================
+(i) Monthly revenue trend (group by month, sort by month):
++-------+----------+------------+
+|Month  |Revenue   |Transactions|
++-------+----------+------------+
+|2025-01|1287530.00|64          |
+|2025-02|1794859.91|72          |
+|2025-03|1788127.85|84          |
+|2025-04|1730221.07|76          |
+|2025-05|1895963.72|87          |
+|2025-06|1598860.73|70          |
+|2025-07|1955929.78|98          |
+|2025-08|2146581.85|85          |
+|2025-09|1707472.26|81          |
+|2025-10|1983612.00|87          |
+|2025-11|2011375.65|84          |
+|2025-12|2172016.30|96          |
++-------+----------+------------+
+
+(ii) Category x Location revenue (pivot) in lakhs INR:
++---------------+------+-----+---------+-------+-------+---------+-----+-----+
+|Category       |Mumbai|Delhi|Bengaluru|Chennai|Kolkata|Hyderabad|Pune |Jammu|
++---------------+------+-----+---------+-------+-------+---------+-----+-----+
+|Clothing       |1.46  |1.36 |1.80     |2.68   |2.34   |2.71     |2.07 |2.92 |
+|Electronics    |13.77 |17.25|11.71    |9.99   |11.09  |15.70    |12.66|10.93|
+|Furniture      |2.27  |5.06 |2.41     |5.34   |2.71   |1.95     |5.70 |2.57 |
+|Groceries      |1.31  |2.40 |1.33     |1.53   |1.37   |0.97     |1.29 |1.48 |
+|Home Appliances|3.18  |5.81 |2.54     |5.76   |9.88   |6.37     |7.96 |5.94 |
+|Sports         |1.72  |2.19 |1.25     |1.50   |0.94   |1.60     |1.71 |1.89 |
++---------------+------+-----+---------+-------+-------+---------+-----+-----+
+
+(iii) Categories whose average bill > 10,000 (filter AFTER aggregation = SQL HAVING):
++---------------+--------+---------+--------+
+|Category       |Avg_Bill|Max_Bill |Min_Bill|
++---------------+--------+---------+--------+
+|Electronics    |46878.33|233471.36|1652.26 |
+|Home Appliances|29466.20|91276.5  |2908.04 |
+|Furniture      |22403.99|123200.85|4381.66 |
++---------------+--------+---------+--------+
+
+(iv) Same analysis with Spark SQL - best store for every category:
++---------------+--------------+----------+
+|Category       |Store_Location|Revenue   |
++---------------+--------------+----------+
+|Electronics    |Delhi         |1724552.92|
+|Home Appliances|Kolkata       |987601.88 |
+|Furniture      |Pune          |570252.58 |
+|Clothing       |Jammu         |291795.52 |
+|Groceries      |Delhi         |239739.30 |
+|Sports         |Delhi         |219489.95 |
++---------------+--------------+----------+
+
+
+==========================================================================================
+  TASK 5: RDD vs DataFrame comparison (revenue per category)
+==========================================================================================
+Category                RDD revenue  DataFrame revenue
+Electronics             10313233.09        10313233.09
+Home Appliances          4744058.01         4744058.01
+Furniture                2800498.73         2800498.73
+Clothing                 1737929.04         1737929.04
+Sports                   1279942.74         1279942.74
+Groceries                1196889.51         1196889.51
+
+Execution time  -> RDD: 650.2 ms | DataFrame: 716.9 ms (first run, includes JVM warm-up)
+Second run      -> RDD: 147.7 ms | DataFrame: 222.7 ms
+Note: with only ~1,000 rows the DataFrame's fixed cost (query analysis, optimisation and
+code generation) dominates, so the RDD can be as fast or faster. On large data the
+DataFrame wins because Catalyst prunes columns, pushes filters into the scan and
+Tungsten processes compact binary rows instead of millions of Java objects.
+
+ Aspect               | RDD                                   | DataFrame
+ ---------------------+---------------------------------------+------------------------------------------
+ Data representation  | Distributed collection of JVM objects | Distributed table of Rows with a schema
+ Schema               | None - fields accessed by position    | Named, typed columns (printSchema)
+ API style            | Functional (map/filter/reduceByKey)   | Declarative (select/groupBy/agg) + SQL
+ Optimization         | None - runs exactly as written        | Catalyst optimizer + Tungsten codegen
+ Memory               | Java objects, GC heavy                | Compact binary (off-heap/UnsafeRow) format
+ Parsing/validation   | Manual (split, toInt, null checks)    | Built-in CSV reader, nulls handled
+ Type safety          | Compile-time (RDD[T])                 | Runtime column resolution
+ Best for             | Unstructured data, low-level control  | Structured data, analytics, BI
+
+
+==========================================================================================
+  TASK 6: Execution plan of a DataFrame query
+==========================================================================================
+== Physical Plan ==
+AdaptiveSparkPlan (14)
++- Sort (13)
+   +- Exchange (12)
+      +- HashAggregate (11)
+         +- Exchange (10)
+            +- HashAggregate (9)
+               +- Filter (8)
+                  +- InMemoryTableScan (1)
+                        +- InMemoryRelation (2)
+                              +- * Project (7)
+                                 +- * Filter (6)
+                                    +- InMemoryTableScan (3)
+                                          +- InMemoryRelation (4)
+                                                +- Scan csv  (5)
+
+
+(1) InMemoryTableScan
+Output [2]: [Store_Location#1405, Total_Sales#1964]
+Arguments: [Store_Location#1405, Total_Sales#1964], [isnotnull(Total_Sales#1964), (Total_Sales#1964 > 10000.0)]
+
+(2) InMemoryRelation
+Arguments: [Transaction_ID#0, Product_Name#1, Category#2, Store_Location#1405, Quantity_Sold#4, Unit_Price#5, Transaction_Date#6, Total_Sales#1964], StorageLevel(disk, memory, deserialized, 1 replicas)
+
+(3) InMemoryTableScan
+Output [7]: [Category#2, Product_Name#1, Quantity_Sold#4, Store_Location#3, Transaction_Date#6, Transaction_ID#0, Unit_Price#5]
+Arguments: [Category#2, Product_Name#1, Quantity_Sold#4, Store_Location#3, Transaction_Date#6, Transaction_ID#0, Unit_Price#5], [isnotnull(Quantity_Sold#4), isnotnull(Unit_Price#5), atleastnnonnulls(3, Product_Name#1, Quantity_Sold#4, Unit_Price#5), (Quantity_Sold#4 > 0), (Unit_Price#5 > 0.0)]
+
+(4) InMemoryRelation
+Arguments: [Transaction_ID#0, Product_Name#1, Category#2, Store_Location#3, Quantity_Sold#4, Unit_Price#5, Transaction_Date#6], StorageLevel(disk, memory, deserialized, 1 replicas)
+
+(5) Scan csv 
+Output [7]: [Transaction_ID#0, Product_Name#1, Category#2, Store_Location#3, Quantity_Sold#4, Unit_Price#5, Transaction_Date#6]
+Batched: false
+Location: InMemoryFileIndex [file:/D:/New folder/SEMESTER V/New folder/Assignment2_Sales_Analysis_DataFrame/data/sales_data.csv]
+ReadSchema: struct<Transaction_ID:string,Product_Name:string,Category:string,Store_Location:string,Quantity_Sold:int,Unit_Price:double,Transaction_Date:date>
+
+(6) Filter [codegen id : 1]
+Input [7]: [Category#2, Product_Name#1, Quantity_Sold#4, Store_Location#3, Transaction_Date#6, Transaction_ID#0, Unit_Price#5]
+Condition : ((((isnotnull(Quantity_Sold#4) AND isnotnull(Unit_Price#5)) AND atleastnnonnulls(3, Product_Name#1, Quantity_Sold#4, Unit_Price#5)) AND (Quantity_Sold#4 > 0)) AND (Unit_Price#5 > 0.0))
+
+(7) Project [codegen id : 1]
+Output [8]: [Transaction_ID#0, Product_Name#1, Category#2, coalesce(Store_Location#3, Unknown) AS Store_Location#1405, Quantity_Sold#4, Unit_Price#5, Transaction_Date#6, round((cast(Quantity_Sold#4 as double) * Unit_Price#5), 2) AS Total_Sales#1964]
+Input [7]: [Category#2, Product_Name#1, Quantity_Sold#4, Store_Location#3, Transaction_Date#6, Transaction_ID#0, Unit_Price#5]
+
+(8) Filter
+Input [2]: [Store_Location#1405, Total_Sales#1964]
+Condition : (isnotnull(Total_Sales#1964) AND (Total_Sales#1964 > 10000.0))
+
+(9) HashAggregate
+Input [2]: [Store_Location#1405, Total_Sales#1964]
+Keys [1]: [Store_Location#1405]
+Functions [1]: [partial_sum(Total_Sales#1964)]
+Aggregate Attributes [1]: [sum#5099]
+Results [2]: [Store_Location#1405, sum#5100]
+
+(10) Exchange
+Input [2]: [Store_Location#1405, sum#5100]
+Arguments: hashpartitioning(Store_Location#1405, 8), ENSURE_REQUIREMENTS, [plan_id=1567]
+
+(11) HashAggregate
+Input [2]: [Store_Location#1405, sum#5100]
+Keys [1]: [Store_Location#1405]
+Functions [1]: [sum(Total_Sales#1964)]
+Aggregate Attributes [1]: [sum(Total_Sales#1964)#4978]
+Results [2]: [Store_Location#1405, sum(Total_Sales#1964)#4978 AS Revenue#4969]
+
+(12) Exchange
+Input [2]: [Store_Location#1405, Revenue#4969]
+Arguments: rangepartitioning(Revenue#4969 DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=1570]
+
+(13) Sort
+Input [2]: [Store_Location#1405, Revenue#4969]
+Arguments: [Revenue#4969 DESC NULLS LAST], true, 0
+
+(14) AdaptiveSparkPlan
+Output [2]: [Store_Location#1405, Revenue#4969]
+Arguments: isFinalPlan=false
+
+
+RDD lineage behind the same DataFrame query (what the DAG scheduler sees):
+(1) MapPartitionsRDD[233] at rdd at SalesAnalysis.scala:273 []
+ |  SQLExecutionRDD[232] at rdd at SalesAnalysis.scala:273 []
+ |  MapPartitionsRDD[231] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+ |  MapPartitionsRDD[230] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+ |  ShuffledRowRDD[229] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+ +-(1) MapPartitionsRDD[228] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+    |  MapPartitionsRDD[224] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+    |  ShuffledRowRDD[223] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+    +-(1) MapPartitionsRDD[222] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+       |  MapPartitionsRDD[221] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+       |  MapPartitionsRDD[220] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+       |  MapPartitionsRDD[219] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+       |  MapPartitionsRDD[218] at $anonfun$withThreadLocalCaptured$2 at CompletableFuture.java:1814 []
+       |  *(1) Project [Transaction_ID#0, Product_Name#1, Category#2, coalesce(Store_Location#3, Unknown) AS Store_Location#1405, Quantity_Sold#4, Unit_Price#5, Transaction_Date#6, round((cast(Quantity_Sold#4 as double) * Unit_Price#5), 2) AS Total_Sales#1964]
++- *(1) Filter ((((isnotnull(Quantity_Sold#4) AND isnotnull(Unit_Price#5)) AND atleastnnonnulls(3, Product_Name#1, Quantity_Sold#4, Unit_Price#5)) AND (Quantity_Sold#4 > 0)) AND (Unit_Price#5 > 0.0))
+   +- InMemoryTableScan [Category#2, Product_Name#1, Quantity_Sold#4, Store_Location#3, Transaction_Date#6, Transaction_ID#0, Unit_Price#5], [isnotnull(Quantity_Sold#4), isnotnull(Unit_Price#5), atleastnnonnulls(3, Product_Name#1, Quantity_Sold#4, Unit_Price#5), (Quantity_Sold#4 > 0), (Unit_Price#5 > 0.0)]
+         +- InMemoryRelation [Transaction_ID#0, Product_Name#1, Category#2, Store_Location#3, Quantity_Sold#4, Unit_Price#5, Transaction_Date#6], StorageLevel(disk, memory, deserialized, 1 replicas)
+               +- FileScan csv [Transaction_ID#0,Product_Name#1... MapPartitionsRDD[75] at show at SalesAnalysis.scala:119 []
+       |      CachedPartitions: 1; MemorySize: 38.4 KiB; DiskSize: 0.0 B
+       |  MapPartitionsRDD[74] at show at SalesAnalysis.scala:119 []
+       |  MapPartitionsRDD[73] at show at SalesAnalysis.scala:119 []
+       |  MapPartitionsRDD[72] at show at SalesAnalysis.scala:119 []
+       |  MapPartitionsRDD[71] at show at SalesAnalysis.scala:119 []
+       |  MapPartitionsRDD[70] at show at SalesAnalysis.scala:119 []
+       |  FileScan csv [Transaction_ID#0,Product_Name#1,Category#2,Store_Location#3,Quantity_Sold#4,Unit_Price#5,Transaction_Date#6] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/D:/New folder/SEMESTER V/New folder/Assignment2_Sales_Analysis_D..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<Transaction_ID:string,Product_Name:string,Category:string,Store_Location:string,Quantity_S...
+ MapPartitionsRDD[3] at count at SalesAnalysis.scala:79 []
+       |      CachedPartitions: 1; MemorySize: 31.1 KiB; DiskSize: 0.0 B
+       |  MapPartitionsRDD[2] at count at SalesAnalysis.scala:79 []
+       |  MapPartitionsRDD[1] at count at SalesAnalysis.scala:79 []
+       |  FileScanRDD[0] at count at SalesAnalysis.scala:79 []
+
+==========================================================================================
+  TASK 7: Lazy evaluation and Catalyst optimization
+==========================================================================================
+Defined read -> withColumn -> select -> filter -> filter -> groupBy in 33.54 ms
+Spark jobs triggered by these transformations : 0  (LAZY - only a logical plan was built)
++--------------+-------------------+
+|Store_Location|Electronics_Revenue|
++--------------+-------------------+
+|         Jammu|         1093044.03|
++--------------+-------------------+
+
+Action show() took 306.95 ms and triggered 2 job(s)
+
+Catalyst plans (parsed -> analyzed -> optimized -> physical):
+== Parsed Logical Plan ==
+'Aggregate [Store_Location#5316], [Store_Location#5316, cast('round('sum('Total_Sales), 2) as decimal(16,2)) AS Electronics_Revenue#5322]
++- Filter (Store_Location#5316 = Jammu)
+   +- Filter (Category#5315 = Electronics)
+      +- Project [Category#5315, Store_Location#5316, Total_Sales#5321, Unit_Price#5318]
+         +- Project [Transaction_ID#5313, Product_Name#5314, Category#5315, Store_Location#5316, Quantity_Sold#5317, Unit_Price#5318, Transaction_Date#5319, (cast(Quantity_Sold#5317 as double) * Unit_Price#5318) AS Total_Sales#5321]
+            +- Relation [Transaction_ID#5313,Product_Name#5314,Category#5315,Store_Location#5316,Quantity_Sold#5317,Unit_Price#5318,Transaction_Date#5319] csv
+
+== Analyzed Logical Plan ==
+Store_Location: string, Electronics_Revenue: decimal(16,2)
+Aggregate [Store_Location#5316], [Store_Location#5316, cast(round(sum(Total_Sales#5321), 2) as decimal(16,2)) AS Electronics_Revenue#5322]
++- Filter (Store_Location#5316 = Jammu)
+   +- Filter (Category#5315 = Electronics)
+      +- Project [Category#5315, Store_Location#5316, Total_Sales#5321, Unit_Price#5318]
+         +- Project [Transaction_ID#5313, Product_Name#5314, Category#5315, Store_Location#5316, Quantity_Sold#5317, Unit_Price#5318, Transaction_Date#5319, (cast(Quantity_Sold#5317 as double) * Unit_Price#5318) AS Total_Sales#5321]
+            +- Relation [Transaction_ID#5313,Product_Name#5314,Category#5315,Store_Location#5316,Quantity_Sold#5317,Unit_Price#5318,Transaction_Date#5319] csv
+
+== Optimized Logical Plan ==
+Aggregate [Store_Location#5316], [Store_Location#5316, cast(round(sum(Total_Sales#5321), 2) as decimal(16,2)) AS Electronics_Revenue#5322]
++- Project [Store_Location#5316, (cast(Quantity_Sold#5317 as double) * Unit_Price#5318) AS Total_Sales#5321]
+   +- Filter ((isnotnull(Category#5315) AND isnotnull(Store_Location#5316)) AND ((Category#5315 = Electronics) AND (Store_Location#5316 = Jammu)))
+      +- Relation [Transaction_ID#5313,Product_Name#5314,Category#5315,Store_Location#5316,Quantity_Sold#5317,Unit_Price#5318,Transaction_Date#5319] csv
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[Store_Location#5316], functions=[sum(Total_Sales#5321)], output=[Store_Location#5316, Electronics_Revenue#5322])
+   +- Exchange hashpartitioning(Store_Location#5316, 8), ENSURE_REQUIREMENTS, [plan_id=1780]
+      +- HashAggregate(keys=[Store_Location#5316], functions=[partial_sum(Total_Sales#5321)], output=[Store_Location#5316, sum#5331])
+         +- Project [Store_Location#5316, (cast(Quantity_Sold#5317 as double) * Unit_Price#5318) AS Total_Sales#5321]
+            +- Filter (((isnotnull(Category#5315) AND isnotnull(Store_Location#5316)) AND (Category#5315 = Electronics)) AND (Store_Location#5316 = Jammu))
+               +- FileScan csv [Category#5315,Store_Location#5316,Quantity_Sold#5317,Unit_Price#5318] Batched: false, DataFilters: [isnotnull(Category#5315), isnotnull(Store_Location#5316), (Category#5315 = Electronics), (Store_..., Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/D:/New folder/SEMESTER V/New folder/Assignment2_Sales_Analysis_D..., PartitionFilters: [], PushedFilters: [IsNotNull(Category), IsNotNull(Store_Location), EqualTo(Category,Electronics), EqualTo(Store_Loc..., ReadSchema: struct<Category:string,Store_Location:string,Quantity_Sold:int,Unit_Price:double>
+
+Observe in the plans above:
+ * Both filters were written AFTER withColumn/select, but the Optimized Logical Plan
+   merges them into ONE Filter and pushes it next to the scan (predicate pushdown):
+   see 'PushedFilters: [IsNotNull(Category), EqualTo(Category,Electronics), ...]'.
+ * The two separate Project steps (withColumn + select) are collapsed into ONE Project.
+ * Column pruning: 'ReadSchema' holds only 4 of the 7 columns (Transaction_ID,
+   Product_Name and Transaction_Date are never read from the file).
+ * HashAggregate appears twice: partial_sum BEFORE the shuffle (Exchange) and the
+   final sum after it, so only one small row per key crosses the network.
+ * AdaptiveSparkPlan: Adaptive Query Execution may re-optimise the plan at runtime
+   using real statistics (e.g. coalescing the 8 shuffle partitions).
+ * None of this happened until the action show() was called (lazy evaluation).
+
+==========================================================================================
+  APPLICATION FINISHED SUCCESSFULLY
+==========================================================================================

@@ -1,0 +1,1001 @@
+Transaction_ID,Product_Name,Category,Store_Location,Quantity_Sold,Unit_Price,Transaction_Date
+TXN00001,Office Chair,Furniture,Chennai,1,6787.52,2025-05-21
+TXN00002,Washing Machine,Home Appliances,Delhi,1,25135.06,2025-12-13
+TXN00003,Tea 500g,Groceries,Chennai,15,235.65,2025-02-17
+TXN00004,Washing Machine,Home Appliances,Chennai,3,24489.69,2025-10-15
+TXN00005,Bookshelf,Furniture,Chennai,3,4993.27,2025-08-03
+TXN00006,Running Shoes,Clothing,Bengaluru,10,2865.96,2025-01-04
+TXN00007,Bookshelf,Furniture,Chennai,2,4646.64,2025-03-21
+TXN00008,Cricket Bat,Sports,Delhi,6,2024.97,2025-07-14
+TXN00009,Men's T-Shirt,Clothing,Jammu,6,611.43,2025-01-23
+TXN00010,Cooking Oil 1L,Groceries,Delhi,5,197.03,2025-07-13
+TXN00011,Cooking Oil 1L,Groceries,Hyderabad,11,191.86,2025-11-13
+TXN00012,Tea 500g,Groceries,Chennai,8,270.64,2025-01-24
+TXN00013,Cricket Bat,Sports,Delhi,5,2413.5,2025-04-30
+TXN00014,Women's Kurti,Clothing,Bengaluru,5,890.62,2025-07-06
+TXN00015,Men's T-Shirt,Clothing,Delhi,6,564.2,2025-05-17
+TXN00016,Dry Fruits 1kg,Groceries,,22,1027.65,2025-05-06
+TXN00017,Running Shoes,Clothing,Chennai,7,2861.01,2025-11-24
+TXN00018,Study Table,Furniture,Chennai,2,6625.14,2025-01-29
+TXN00019,Football,Sports,Kolkata,1,689.66,2025-07-25
+TXN00020,Bluetooth Speaker,Electronics,Hyderabad,2,2706.57,2025-10-18
+TXN00021,Refrigerator,Home Appliances,Jammu,3,27995.7,2025-11-26
+TXN00022,Smart Watch,Electronics,Kolkata,3,6031.52,2025-10-15
+TXN00023,Sofa Set,Furniture,Pune,3,37456.1,2025-10-26
+TXN00024,Men's T-Shirt,Clothing,Jammu,4,658.58,2025-03-12
+TXN00025,Bluetooth Speaker,Electronics,Bengaluru,1,2680.55,2025-03-20
+TXN00026,Yoga Mat,Sports,Pune,7,814.41,2025-07-17
+TXN00027,Dry Fruits 1kg,Groceries,Mumbai,16,1106.41,2025-10-11
+TXN00028,Study Table,Furniture,Kolkata,3,5722.04,2025-10-02
+TXN00029,Cricket Bat,Sports,Bengaluru,6,2029.08,2025-08-11
+TXN00030,Running Shoes,Clothing,Bengaluru,1,3271.2,2025-05-15
+TXN00031,Basmati Rice 5kg,Groceries,Chennai,5,698.17,2025-06-02
+TXN00032,Smart Watch,Electronics,Mumbai,3,6841.26,2025-10-04
+TXN00033,Dry Fruits 1kg,Groceries,Hyderabad,12,1097.49,2025-02-27
+TXN00034,Football,Sports,Delhi,5,616.13,2025-05-04
+TXN00035,Bluetooth Speaker,Electronics,Bengaluru,4,2658.01,2025-09-30
+TXN00036,Smart Watch,Electronics,Kolkata,4,7080.9,2025-03-26
+TXN00037,Basmati Rice 5kg,Groceries,Chennai,21,640.01,2025-04-19
+TXN00038,Bookshelf,Furniture,Hyderabad,2,4703.03,2025-12-10
+TXN00039,Running Shoes,Clothing,Chennai,9,2969.9,2025-05-07
+TXN00040,Bluetooth Speaker,Electronics,Chennai,3,2260.52,2025-10-11
+TXN00041,Tea 500g,Groceries,Mumbai,9,234.37,2025-12-29
+TXN00042,Washing Machine,Home Appliances,Delhi,1,25946.02,2025-06-19
+TXN00043,Basmati Rice 5kg,Groceries,Chennai,9,621.2,2025-09-06
+TXN00044,Cooking Oil 1L,Groceries,Jammu,6,188.04,2025-10-20
+TXN00045,Washing Machine,Home Appliances,Delhi,2,25475.99,2025-04-08
+TXN00046,Headphones,Electronics,Jammu,4,1747.55,2025-07-30
+TXN00047,Dumbbell Set,Sports,Delhi,1,3621.36,2025-11-27
+TXN00048,Smartphone,Electronics,Chennai,4,23004.14,2025-02-25
+TXN00049,Refrigerator,Home Appliances,Pune,1,28203.2,2025-03-13
+TXN00050,LED TV,Electronics,Jammu,3,31760.82,2025-02-08
+TXN00051,Yoga Mat,Sports,Mumbai,2,727.18,2025-10-04
+TXN00052,Bluetooth Speaker,Electronics,Jammu,2,2333.16,2025-09-06
+TXN00053,Refrigerator,Home Appliances,Pune,2,30253.68,2025-03-26
+TXN00054,Laptop,Electronics,Kolkata,4,52417.23,2025-08-21
+TXN00055,Denim Jeans,Clothing,Bengaluru,9,1547.53,2025-09-07
+TXN00056,Refrigerator,Home Appliances,Mumbai,2,26419.13,2025-01-30
+TXN00057,Sofa Set,Furniture,Jammu,2,34634.46,2025-10-27
+TXN00058,Basmati Rice 5kg,Groceries,Delhi,18,605.47,2025-09-18
+TXN00059,Dumbbell Set,Sports,Chennai,3,3197.96,2025-02-04
+TXN00060,Women's Kurti,Clothing,Chennai,2,978.4,2025-10-19
+TXN00061,Tea 500g,Groceries,Pune,21,236.07,2025-02-11
+TXN00062,Study Table,Furniture,Kolkata,3,6280.88,2025-06-11
+TXN00063,Refrigerator,Home Appliances,Kolkata,3,29210.67,2025-05-03
+TXN00064,Women's Kurti,Clothing,Jammu,3,929.87,2025-06-03
+TXN00065,Air Purifier,Home Appliances,Delhi,1,10822.36,2025-11-15
+TXN00066,Bluetooth Speaker,Electronics,Hyderabad,2,2502.94,2025-03-09
+TXN00067,Bluetooth Speaker,Electronics,Jammu,2,2434.76,2025-03-22
+TXN00068,Football,Sports,Mumbai,5,664.52,2025-12-01
+TXN00069,Study Table,Furniture,Delhi,3,5951.23,2025-12-06
+TXN00070,Smart Watch,Electronics,Bengaluru,3,6000.06,2025-02-24
+TXN00071,Microwave Oven,Home Appliances,Chennai,-2,9699.18,2025-06-25
+TXN00072,Study Table,Furniture,Jammu,3,6637.61,2025-09-16
+TXN00073,Microwave Oven,Home Appliances,Kolkata,1,8725.37,2025-08-05
+TXN00074,Smartphone,Electronics,Kolkata,1,21267.65,2025-03-08
+TXN00075,LED TV,Electronics,Mumbai,4,32330.75,2025-08-07
+TXN00076,Headphones,Electronics,Bengaluru,1,1960.22,2025-12-20
+TXN00077,Cooking Oil 1L,Groceries,Bengaluru,3,192.05,2025-10-26
+TXN00078,Denim Jeans,Clothing,Mumbai,3,1361.64,2025-07-06
+TXN00079,Men's T-Shirt,Clothing,Delhi,4,620.81,2025-12-08
+TXN00080,Men's T-Shirt,Clothing,Bengaluru,9,645.02,2025-07-28
+TXN00081,Washing Machine,Home Appliances,Pune,1,26285.79,2025-04-01
+TXN00082,Laptop,Electronics,Pune,2,57602.21,2025-06-20
+TXN00083,Yoga Mat,Sports,Delhi,4,761.74,2025-12-26
+TXN00084,Women's Kurti,Clothing,Chennai,1,963.48,2025-04-24
+TXN00085,Football,Sports,Chennai,8,630.46,2025-04-27
+TXN00086,Laptop,Electronics,Delhi,2,53883.13,2025-05-23
+TXN00087,Cricket Bat,Sports,Pune,5,2134.5,2025-09-18
+TXN00088,Study Table,Furniture,Delhi,3,5990.63,2025-01-15
+TXN00089,Microwave Oven,Home Appliances,Mumbai,1,9653.12,2025-05-16
+TXN00090,Headphones,Electronics,Pune,4,1744.45,2025-06-10
+TXN00091,Dry Fruits 1kg,Groceries,Chennai,18,1015.44,2025-10-23
+TXN00092,Microwave Oven,Home Appliances,Chennai,1,9896.69,2025-01-01
+TXN00093,Men's T-Shirt,Clothing,,7,547.48,2025-12-07
+TXN00094,Dry Fruits 1kg,Groceries,Kolkata,12,1135.95,2025-03-05
+TXN00095,Basmati Rice 5kg,Groceries,Pune,11,671.7,2025-06-17
+TXN00096,Bookshelf,Furniture,Pune,2,4852.24,2025-04-09
+TXN00097,Study Table,Furniture,Kolkata,2,6419.87,2025-03-31
+TXN00098,Women's Kurti,Clothing,Kolkata,9,959.0,2025-06-05
+TXN00099,Refrigerator,Home Appliances,Hyderabad,2,29600.25,2025-11-07
+TXN00100,Running Shoes,Clothing,Jammu,8,2964.31,2025-04-20
+TXN00101,Yoga Mat,Sports,Hyderabad,3,824.38,2025-05-26
+TXN00102,Bluetooth Speaker,Electronics,Chennai,2,2586.4,2025-04-26
+TXN00103,Smart Watch,Electronics,Delhi,1,5910.08,2025-09-01
+TXN00104,Running Shoes,Clothing,Chennai,7,3230.6,2025-10-22
+TXN00105,Bookshelf,Furniture,Chennai,3,4688.62,2025-07-24
+TXN00106,Smart Watch,Electronics,Pune,1,7010.46,2025-02-24
+TXN00107,Washing Machine,Home Appliances,Jammu,1,25459.73,2025-12-23
+TXN00108,Smartphone,Electronics,Jammu,2,23836.87,2025-03-04
+TXN00109,Smart Watch,Electronics,Hyderabad,4,6717.85,2025-10-14
+TXN00110,Cricket Bat,Sports,Pune,8,2249.57,2025-09-16
+TXN00111,Football,Sports,Jammu,8,701.64,2025-09-01
+TXN00112,Microwave Oven,Home Appliances,Jammu,1,10145.74,2025-05-22
+TXN00113,Office Chair,Furniture,Kolkata,1,7161.9,2025-02-09
+TXN00114,Washing Machine,Home Appliances,Delhi,2,23212.07,2025-10-04
+TXN00115,Smart Watch,Electronics,Bengaluru,2,6150.64,2025-12-22
+TXN00116,Bookshelf,Furniture,Hyderabad,1,4381.66,2025-07-28
+TXN00117,Cooking Oil 1L,Groceries,Pune,16,176.97,2025-04-16
+TXN00118,Women's Kurti,Clothing,Pune,10,979.2,2025-01-11
+TXN00119,Winter Jacket,Clothing,Pune,1,3808.83,2025-06-02
+TXN00120,Dumbbell Set,Sports,Chennai,7,3526.75,2025-10-07
+TXN00121,Winter Jacket,Clothing,Mumbai,4,3340.1,2025-09-06
+TXN00122,Women's Kurti,Clothing,Bengaluru,6,929.36,2025-07-27
+TXN00123,Football,Sports,Mumbai,8,704.54,2025-11-15
+TXN00124,Women's Kurti,Clothing,Delhi,10,910.58,2025-01-14
+TXN00125,Office Chair,Furniture,Bengaluru,2,6953.55,2025-08-25
+TXN00126,Smartphone,Electronics,Jammu,3,21468.06,2025-04-19
+TXN00127,Air Purifier,Home Appliances,Kolkata,2,12626.95,2025-07-14
+TXN00128,Cricket Bat,Sports,Jammu,7,2091.0,2025-02-11
+TXN00129,Laptop,Electronics,Chennai,1,60498.99,2025-06-29
+TXN00130,Office Chair,Furniture,Mumbai,1,7921.85,2025-11-30
+TXN00131,Cricket Bat,Sports,Mumbai,1,2397.83,2025-04-13
+TXN00132,Dry Fruits 1kg,Groceries,Delhi,6,1042.48,2025-08-31
+TXN00133,Tea 500g,Groceries,Hyderabad,8,258.18,2025-05-12
+TXN00134,LED TV,Electronics,Kolkata,1,33777.87,2025-03-25
+TXN00135,Headphones,Electronics,Pune,1,1954.4,2025-10-22
+TXN00136,Women's Kurti,Clothing,Chennai,4,822.76,2025-12-20
+TXN00137,Headphones,Electronics,Delhi,3,1926.11,2025-11-04
+TXN00138,Yoga Mat,Sports,Hyderabad,1,774.58,2025-08-08
+TXN00139,Bluetooth Speaker,Electronics,Jammu,3,2256.33,2025-08-04
+TXN00140,Headphones,Electronics,Jammu,4,1965.88,2025-11-22
+TXN00141,Bookshelf,Furniture,Kolkata,1,4738.07,2025-09-25
+TXN00142,Dry Fruits 1kg,Groceries,Pune,19,1160.42,2025-08-27
+TXN00143,Football,Sports,Delhi,5,626.9,2025-05-06
+TXN00144,Microwave Oven,Home Appliances,Pune,2,9013.34,2025-08-26
+TXN00145,Air Purifier,Home Appliances,Bengaluru,1,11986.34,2025-06-16
+TXN00146,Winter Jacket,Clothing,Hyderabad,4,3397.41,2025-05-13
+TXN00147,Microwave Oven,Home Appliances,Mumbai,3,9882.25,2025-05-22
+TXN00148,Basmati Rice 5kg,Groceries,Jammu,8,596.13,2025-07-28
+TXN00149,Cooking Oil 1L,Groceries,Jammu,9,186.86,2025-11-27
+TXN00150,Running Shoes,Clothing,Pune,1,2754.91,2025-04-24
+TXN00151,Bookshelf,Furniture,Hyderabad,1,4613.96,2025-10-25
+TXN00152,Winter Jacket,Clothing,Hyderabad,9,3520.64,2025-08-06
+TXN00153,Men's T-Shirt,Clothing,Chennai,8,571.56,2025-05-09
+TXN00154,Headphones,Electronics,Bengaluru,2,1733.6,2025-10-02
+TXN00155,Refrigerator,Home Appliances,Kolkata,1,29336.19,2025-05-22
+TXN00156,Headphones,Electronics,Bengaluru,2,1726.65,2025-07-04
+TXN00157,Mixer Grinder,Home Appliances,Kolkata,1,3333.13,2025-03-06
+TXN00158,Smartphone,Electronics,Bengaluru,1,22234.78,2025-12-24
+TXN00159,Office Chair,Furniture,Kolkata,2,6903.88,2025-01-07
+TXN00160,Winter Jacket,Clothing,Mumbai,8,3457.34,2025-04-05
+TXN00161,Microwave Oven,Home Appliances,Pune,2,8766.77,2025-02-03
+TXN00162,Winter Jacket,Clothing,Mumbai,2,3552.9,2025-12-18
+TXN00163,Smart Watch,Electronics,Delhi,2,6904.48,2025-06-05
+TXN00164,Washing Machine,Home Appliances,Chennai,1,24278.75,2025-08-02
+TXN00165,Cricket Bat,Sports,Kolkata,7,2178.23,2025-08-15
+TXN00166,Dumbbell Set,Sports,Mumbai,7,3363.77,2025-11-14
+TXN00167,Dry Fruits 1kg,Groceries,Chennai,25,1011.83,2025-04-17
+TXN00168,Microwave Oven,Home Appliances,Bengaluru,3,8704.26,2025-05-03
+TXN00169,Cooking Oil 1L,Groceries,Jammu,4,167.64,2025-07-29
+TXN00170,Bookshelf,Furniture,Chennai,3,4771.12,2025-01-17
+TXN00171,Mixer Grinder,Home Appliances,Delhi,3,3060.94,2025-08-21
+TXN00172,Study Table,Furniture,Chennai,1,6725.65,2025-11-17
+TXN00173,Denim Jeans,Clothing,Bengaluru,2,1512.36,2025-11-28
+TXN00174,Microwave Oven,Home Appliances,Kolkata,1,8685.68,2025-03-26
+TXN00175,Dry Fruits 1kg,Groceries,Jammu,25,1171.33,2025-05-28
+TXN00176,Headphones,Electronics,Pune,4,1867.92,2025-12-25
+TXN00177,Microwave Oven,Home Appliances,Delhi,3,9575.96,2025-08-13
+TXN00178,Dry Fruits 1kg,Groceries,Kolkata,3,1185.67,2025-06-15
+TXN00179,Laptop,Electronics,Mumbai,1,52018.17,2025-12-12
+TXN00180,Cricket Bat,Sports,Jammu,5,2233.55,2025-03-31
+TXN00181,Basmati Rice 5kg,Groceries,Bengaluru,22,642.49,2025-05-23
+TXN00182,Tea 500g,Groceries,Delhi,15,267.01,2025-09-09
+TXN00183,Winter Jacket,Clothing,Delhi,6,3434.86,2025-06-14
+TXN00184,Dumbbell Set,Sports,Jammu,3,3380.86,2025-12-22
+TXN00185,Mixer Grinder,Home Appliances,Mumbai,3,3484.92,2025-10-09
+TXN00186,Running Shoes,Clothing,Delhi,2,2887.75,2025-06-15
+TXN00187,Cricket Bat,Sports,Jammu,7,2360.56,2025-01-01
+TXN00188,Denim Jeans,Clothing,Jammu,1,1405.34,2025-07-05
+TXN00189,Office Chair,Furniture,Kolkata,2,7889.99,2025-04-15
+TXN00190,Cooking Oil 1L,Groceries,Jammu,6,195.4,2025-08-13
+TXN00191,Headphones,Electronics,Chennai,1,1970.33,2025-11-08
+TXN00192,Bookshelf,Furniture,Pune,1,4618.32,2025-01-08
+TXN00193,Bluetooth Speaker,Electronics,Jammu,2,2746.13,2025-02-28
+TXN00194,Headphones,Electronics,Kolkata,2,1799.42,2025-05-30
+TXN00195,Denim Jeans,Clothing,Jammu,8,1642.98,2025-05-05
+TXN00196,Cooking Oil 1L,Groceries,Bengaluru,6,175.81,2025-11-03
+TXN00197,Dumbbell Set,Sports,Hyderabad,2,3343.37,2025-08-01
+TXN00198,Yoga Mat,Sports,Kolkata,5,850.22,2025-05-25
+TXN00199,Football,Sports,Jammu,8,697.48,2025-08-17
+TXN00200,Men's T-Shirt,Clothing,Pune,6,605.22,2025-10-06
+TXN00201,Running Shoes,Clothing,Chennai,6,3220.69,2025-12-24
+TXN00202,Tea 500g,Groceries,Mumbai,14,246.15,2025-07-30
+TXN00203,Air Purifier,Home Appliances,Pune,3,11935.14,2025-07-15
+TXN00204,Study Table,Furniture,Mumbai,3,6796.21,2025-09-11
+TXN00205,Smart Watch,Electronics,Delhi,3,6980.61,2025-08-14
+TXN00206,Basmati Rice 5kg,Groceries,Pune,-16,587.0,2025-03-15
+TXN00207,Dumbbell Set,Sports,Hyderabad,3,3202.38,2025-05-16
+TXN00208,Dry Fruits 1kg,Groceries,Hyderabad,24,1077.45,2025-02-11
+TXN00209,Dumbbell Set,Sports,Jammu,7,3817.9,2025-11-17
+TXN00210,Dumbbell Set,Sports,Kolkata,1,3582.22,2025-05-01
+TXN00211,Washing Machine,Home Appliances,Delhi,3,22033.82,2025-02-20
+TXN00212,Running Shoes,Clothing,Mumbai,3,3115.36,2025-01-15
+TXN00213,Air Purifier,Home Appliances,Pune,1,11504.08,2025-07-11
+TXN00214,Smart Watch,Electronics,Bengaluru,2,6540.52,2025-10-17
+TXN00215,LED TV,Electronics,Chennai,2,29305.4,2025-07-15
+TXN00216,Winter Jacket,Clothing,Kolkata,10,3249.25,2025-08-25
+TXN00217,Running Shoes,Clothing,Kolkata,5,3099.07,2025-08-27
+TXN00218,Study Table,Furniture,Hyderabad,3,5775.89,2025-08-15
+TXN00219,Tea 500g,Groceries,Kolkata,11,267.22,2025-08-06
+TXN00220,Running Shoes,Clothing,Jammu,5,2818.59,2025-07-16
+TXN00221,Headphones,Electronics,Kolkata,2,1757.29,2025-07-03
+TXN00222,Bookshelf,Furniture,Pune,2,4341.06,2025-12-04
+TXN00223,Microwave Oven,Home Appliances,Mumbai,1,9625.27,2025-12-18
+TXN00224,Dry Fruits 1kg,Groceries,Chennai,25,1099.28,2025-05-27
+TXN00225,Dry Fruits 1kg,Groceries,Kolkata,13,1038.18,2025-04-08
+TXN00226,Study Table,Furniture,Bengaluru,3,6531.66,2025-12-15
+TXN00227,Office Chair,Furniture,Mumbai,1,8105.11,2025-11-27
+TXN00228,Mixer Grinder,Home Appliances,Bengaluru,2,2901.35,2025-07-06
+TXN00229,Bluetooth Speaker,Electronics,Bengaluru,3,2413.36,2025-08-01
+TXN00230,Refrigerator,Home Appliances,Kolkata,1,29604.47,2025-07-07
+TXN00231,Football,Sports,Kolkata,3,618.41,2025-09-04
+TXN00232,Sofa Set,Furniture,Delhi,2,40312.17,2025-08-28
+TXN00233,Smart Watch,Electronics,Pune,2,6968.18,2025-12-12
+TXN00234,Dumbbell Set,Sports,Mumbai,6,3213.21,2025-07-22
+TXN00235,Microwave Oven,Home Appliances,Kolkata,3,8784.82,2025-07-08
+TXN00236,Tea 500g,Groceries,Delhi,14,276.77,2025-07-10
+TXN00237,Study Table,Furniture,Hyderabad,1,6164.63,2025-11-14
+TXN00238,Dry Fruits 1kg,Groceries,Jammu,9,1132.48,2025-11-22
+TXN00239,Bookshelf,Furniture,Bengaluru,2,4943.27,2025-03-01
+TXN00240,Smartphone,Electronics,Delhi,1,21139.2,2025-09-10
+TXN00241,Headphones,Electronics,Pune,2,1939.41,2025-03-11
+TXN00242,Running Shoes,Clothing,Pune,6,3101.26,2025-12-23
+TXN00243,Tea 500g,Groceries,Delhi,25,271.78,2025-08-01
+TXN00244,Football,Sports,Mumbai,8,665.03,2025-05-24
+TXN00245,Bookshelf,Furniture,Chennai,2,4528.58,2025-08-16
+TXN00246,Dumbbell Set,Sports,Hyderabad,6,3219.55,2025-12-18
+TXN00247,Cooking Oil 1L,Groceries,Kolkata,22,174.91,2025-07-23
+TXN00248,Refrigerator,Home Appliances,Delhi,1,30514.46,2025-08-21
+TXN00249,Study Table,Furniture,Mumbai,1,6375.71,2025-11-02
+TXN00250,Smartphone,Electronics,Chennai,3,20871.7,2025-03-06
+TXN00251,Bluetooth Speaker,Electronics,Hyderabad,2,2543.19,2025-04-30
+TXN00252,Cricket Bat,Sports,Mumbai,3,2327.0,2025-11-02
+TXN00253,Microwave Oven,Home Appliances,Kolkata,1,10426.3,2025-10-04
+TXN00254,Yoga Mat,Sports,Bengaluru,3,736.67,2025-01-14
+TXN00255,Laptop,Electronics,Hyderabad,3,58189.83,2025-05-02
+TXN00256,Laptop,Electronics,Pune,2,52419.04,2025-03-06
+TXN00257,Basmati Rice 5kg,Groceries,Jammu,5,681.94,2025-09-01
+TXN00258,Cricket Bat,Sports,Jammu,6,2205.82,2025-02-25
+TXN00259,Basmati Rice 5kg,Groceries,Kolkata,9,707.9,2025-01-23
+TXN00260,Running Shoes,Clothing,Pune,1,2735.58,2025-09-03
+TXN00261,Denim Jeans,Clothing,Delhi,2,1496.08,2025-08-16
+TXN00262,Bluetooth Speaker,Electronics,Bengaluru,3,2554.15,2025-02-03
+TXN00263,Microwave Oven,Home Appliances,Hyderabad,3,9752.85,2025-10-08
+TXN00264,Women's Kurti,Clothing,Pune,10,904.49,2025-08-21
+TXN00265,Headphones,Electronics,Chennai,1,1927.01,2025-11-30
+TXN00266,Denim Jeans,Clothing,Hyderabad,8,1615.35,2025-07-31
+TXN00267,Football,Sports,Hyderabad,8,636.83,2025-02-18
+TXN00268,Denim Jeans,Clothing,Bengaluru,6,1548.5,2025-07-11
+TXN00269,Study Table,Furniture,Delhi,2,5663.25,2025-02-13
+TXN00270,Denim Jeans,Clothing,Bengaluru,2,1572.33,2025-07-10
+TXN00271,Cooking Oil 1L,Groceries,Hyderabad,3,183.11,2025-10-15
+TXN00272,Study Table,Furniture,Pune,1,6089.4,2025-12-07
+TXN00273,Dumbbell Set,Sports,Kolkata,1,3827.88,2025-11-04
+TXN00274,Men's T-Shirt,Clothing,Bengaluru,2,608.33,2025-04-19
+TXN00275,Study Table,Furniture,Hyderabad,2,5858.06,2025-02-25
+TXN00276,Dumbbell Set,Sports,Chennai,6,3230.42,2025-05-23
+TXN00277,Yoga Mat,Sports,Mumbai,7,854.16,2025-11-15
+TXN00278,Dry Fruits 1kg,Groceries,Mumbai,23,1172.48,2025-05-17
+TXN00279,LED TV,Electronics,Hyderabad,3,33297.27,2025-06-08
+TXN00280,Men's T-Shirt,Clothing,Pune,1,560.83,2025-03-15
+TXN00281,Bluetooth Speaker,Electronics,Delhi,2,2620.48,2025-01-16
+TXN00282,Sofa Set,Furniture,Jammu,3,35835.01,2025-08-03
+TXN00283,Air Purifier,Home Appliances,Delhi,1,11688.13,2025-06-16
+TXN00284,Smartphone,Electronics,Mumbai,2,20492.6,2025-11-13
+TXN00285,Study Table,Furniture,Pune,1,5917.41,2025-12-05
+TXN00286,Winter Jacket,Clothing,Chennai,10,3458.44,2025-05-20
+TXN00287,Cricket Bat,Sports,Kolkata,2,2131.88,2025-02-26
+TXN00288,Study Table,Furniture,Kolkata,3,6315.49,2025-09-27
+TXN00289,Smartphone,Electronics,Mumbai,2,21539.16,2025-11-03
+TXN00290,Laptop,Electronics,Bengaluru,2,52815.61,2025-04-19
+TXN00291,Cricket Bat,Sports,Mumbai,5,2107.36,2025-03-03
+TXN00292,Winter Jacket,Clothing,Chennai,,3272.05,2025-07-14
+TXN00293,Basmati Rice 5kg,Groceries,Delhi,19,693.34,2025-07-01
+TXN00294,Women's Kurti,Clothing,Delhi,1,887.53,2025-08-24
+TXN00295,Dumbbell Set,Sports,Pune,6,3553.03,2025-10-21
+TXN00296,Bookshelf,Furniture,Pune,3,4720.99,2025-02-28
+TXN00297,Laptop,Electronics,Jammu,3,51390.6,2025-11-13
+TXN00298,Football,Sports,Chennai,6,596.46,2025-02-24
+TXN00299,Denim Jeans,Clothing,Pune,10,1469.15,2025-02-10
+TXN00300,Dumbbell Set,Sports,Hyderabad,5,3672.06,2025-04-24
+TXN00301,Cricket Bat,Sports,Delhi,3,2013.61,2025-11-21
+TXN00302,Basmati Rice 5kg,Groceries,Hyderabad,18,610.21,2025-06-28
+TXN00303,Sofa Set,Furniture,Delhi,3,40394.28,2025-05-01
+TXN00304,Smart Watch,Electronics,Bengaluru,3,6106.45,2025-11-05
+TXN00305,Cricket Bat,Sports,Jammu,2,2057.94,2025-11-18
+TXN00306,Running Shoes,Clothing,Hyderabad,10,3154.87,2025-08-18
+TXN00307,Dumbbell Set,Sports,Jammu,6,3255.67,2025-02-04
+TXN00308,Running Shoes,Clothing,Mumbai,5,3176.74,2025-10-30
+TXN00309,Men's T-Shirt,Clothing,Jammu,9,547.99,2025-08-25
+TXN00310,Smartphone,Electronics,Delhi,1,21422.45,2025-05-27
+TXN00311,Office Chair,Furniture,Pune,1,7672.51,2025-09-17
+TXN00312,Running Shoes,Clothing,Jammu,10,3031.58,2025-01-22
+TXN00313,Yoga Mat,Sports,Bengaluru,4,770.48,2025-09-01
+TXN00314,Smartphone,Electronics,Delhi,4,20255.41,2025-06-25
+TXN00315,Basmati Rice 5kg,Groceries,Jammu,22,607.43,2025-05-07
+TXN00316,Running Shoes,Clothing,Hyderabad,9,3012.64,2025-03-23
+TXN00317,Men's T-Shirt,Clothing,Mumbai,5,585.51,2025-06-23
+TXN00318,Yoga Mat,Sports,Pune,6,729.63,2025-02-18
+TXN00319,Mixer Grinder,Home Appliances,Bengaluru,2,3343.19,2025-12-03
+TXN00320,Air Purifier,Home Appliances,Hyderabad,1,12198.57,2025-03-14
+TXN00321,Mixer Grinder,Home Appliances,Bengaluru,3,3327.03,2025-07-20
+TXN00322,Dry Fruits 1kg,Groceries,Pune,24,1196.36,2025-06-08
+TXN00323,Office Chair,Furniture,Delhi,2,7969.78,2025-12-10
+TXN00324,Office Chair,Furniture,Mumbai,3,7385.11,2025-07-05
+TXN00325,Men's T-Shirt,Clothing,Hyderabad,5,560.7,2025-04-20
+TXN00326,Cricket Bat,Sports,Bengaluru,8,2064.48,2025-03-12
+TXN00327,Bluetooth Speaker,Electronics,Mumbai,3,2672.21,2025-02-21
+TXN00328,Study Table,Furniture,Bengaluru,2,6666.73,2025-11-13
+TXN00329,Dry Fruits 1kg,Groceries,Bengaluru,14,1023.94,2025-04-03
+TXN00330,Sofa Set,Furniture,Chennai,2,34532.06,2025-07-06
+TXN00331,Running Shoes,Clothing,Chennai,10,2870.0,2025-08-18
+TXN00332,Cooking Oil 1L,Groceries,Chennai,9,173.14,2025-08-29
+TXN00333,Men's T-Shirt,Clothing,Kolkata,10,657.04,2025-08-25
+TXN00334,Cricket Bat,Sports,Bengaluru,7,2201.28,2025-08-03
+TXN00335,Football,Sports,Kolkata,4,689.16,2025-03-12
+TXN00336,Smartphone,Electronics,Delhi,4,23646.11,2025-10-11
+TXN00337,Bookshelf,Furniture,Delhi,3,5137.12,2025-05-26
+TXN00338,Cricket Bat,Sports,Bengaluru,3,2100.03,2025-09-20
+TXN00339,Football,Sports,Jammu,7,596.92,2025-04-24
+TXN00340,Men's T-Shirt,Clothing,Hyderabad,1,588.8,2025-07-22
+TXN00341,Washing Machine,Home Appliances,Chennai,2,26373.72,2025-07-11
+TXN00342,Laptop,Electronics,Hyderabad,3,59739.08,2025-11-29
+TXN00343,Yoga Mat,Sports,Jammu,3,741.09,2025-05-27
+TXN00344,Bookshelf,Furniture,Jammu,1,5048.49,2025-08-29
+TXN00345,Dry Fruits 1kg,Groceries,Kolkata,2,1189.29,2025-01-10
+TXN00346,Refrigerator,Home Appliances,Pune,1,28273.3,2025-11-08
+TXN00347,Headphones,Electronics,Mumbai,3,1705.55,2025-03-04
+TXN00348,Washing Machine,Home Appliances,Jammu,2,24666.97,2025-11-15
+TXN00349,Bluetooth Speaker,Electronics,Mumbai,1,2668.34,2025-09-13
+TXN00350,Office Chair,Furniture,Kolkata,3,7612.57,2025-03-15
+TXN00351,Denim Jeans,Clothing,Pune,1,1533.42,2025-05-04
+TXN00352,LED TV,Electronics,Delhi,1,32150.3,2025-07-04
+TXN00353,Basmati Rice 5kg,Groceries,Mumbai,19,650.95,2025-09-17
+TXN00354,Women's Kurti,Clothing,Hyderabad,8,816.93,2025-07-18
+TXN00355,Microwave Oven,Home Appliances,Hyderabad,3,8580.86,2025-02-04
+TXN00356,Washing Machine,Home Appliances,Hyderabad,3,24754.1,2025-02-23
+TXN00357,Smart Watch,Electronics,Bengaluru,1,6307.99,2025-06-23
+TXN00358,Football,Sports,Bengaluru,8,712.51,2025-09-03
+TXN00359,Yoga Mat,Sports,Mumbai,3,729.18,2025-08-23
+TXN00360,Mixer Grinder,Home Appliances,Mumbai,1,2908.04,2025-04-13
+TXN00361,Air Purifier,Home Appliances,Jammu,2,12036.92,2025-10-06
+TXN00362,Microwave Oven,Home Appliances,Kolkata,-1,9981.25,2025-04-08
+TXN00363,Men's T-Shirt,Clothing,Kolkata,1,642.82,2025-06-19
+TXN00364,Headphones,Electronics,Jammu,3,1777.3,2025-07-24
+TXN00365,Women's Kurti,Clothing,Jammu,6,984.18,2025-09-12
+TXN00366,Men's T-Shirt,Clothing,Pune,9,571.05,2025-02-12
+TXN00367,Bluetooth Speaker,Electronics,Kolkata,4,2551.23,2025-04-03
+TXN00368,Air Purifier,Home Appliances,Kolkata,1,10992.17,2025-12-05
+TXN00369,Mixer Grinder,Home Appliances,Bengaluru,2,3265.68,2025-08-07
+TXN00370,Bookshelf,Furniture,Hyderabad,2,4657.49,2025-01-22
+TXN00371,Dry Fruits 1kg,Groceries,Delhi,15,1050.4,2025-01-30
+TXN00372,Study Table,Furniture,Bengaluru,3,6083.7,2025-09-20
+TXN00373,Laptop,Electronics,Jammu,2,58835.36,2025-12-14
+TXN00374,Smartphone,Electronics,Hyderabad,2,20095.83,2025-11-27
+TXN00375,Men's T-Shirt,Clothing,Bengaluru,7,652.85,2025-01-17
+TXN00376,Study Table,Furniture,Jammu,2,6756.54,2025-07-10
+TXN00377,Cricket Bat,Sports,Hyderabad,2,2232.53,2025-09-29
+TXN00378,Women's Kurti,Clothing,Delhi,6,925.89,2025-05-08
+TXN00379,Laptop,Electronics,Delhi,2,54989.48,2025-07-18
+TXN00380,Microwave Oven,Home Appliances,Kolkata,2,9887.67,2025-04-20
+TXN00381,Bookshelf,Furniture,Delhi,2,4512.17,2025-03-11
+TXN00382,Running Shoes,Clothing,Delhi,3,3238.13,2025-08-16
+TXN00383,Yoga Mat,Sports,Delhi,6,825.82,2025-12-30
+TXN00384,Cooking Oil 1L,Groceries,Bengaluru,19,172.45,2025-06-03
+TXN00385,Bookshelf,Furniture,Bengaluru,3,5210.23,2025-11-23
+TXN00386,Yoga Mat,Sports,Chennai,6,800.4,2025-03-04
+TXN00387,Yoga Mat,Sports,Mumbai,3,756.93,2025-09-10
+TXN00388,Men's T-Shirt,Clothing,Bengaluru,9,607.66,2025-08-28
+TXN00389,Dry Fruits 1kg,Groceries,Jammu,4,1004.46,2025-07-23
+TXN00390,Basmati Rice 5kg,Groceries,Delhi,15,684.99,2025-10-22
+TXN00391,Smart Watch,Electronics,Jammu,3,6685.04,2025-08-19
+TXN00392,Study Table,Furniture,Bengaluru,3,6007.2,2025-10-10
+TXN00393,Cricket Bat,Sports,Delhi,3,2170.35,2025-01-29
+TXN00394,Basmati Rice 5kg,Groceries,Hyderabad,6,624.54,2025-03-24
+TXN00395,Bookshelf,Furniture,Kolkata,1,4652.18,2025-09-23
+TXN00396,Dumbbell Set,Sports,Kolkata,2,3325.42,2025-11-22
+TXN00397,Smart Watch,Electronics,Bengaluru,3,6648.76,2025-02-17
+TXN00398,Tea 500g,Groceries,Hyderabad,20,242.02,2025-12-04
+TXN00399,Football,Sports,Delhi,1,692.28,2025-01-15
+TXN00400,Smartphone,Electronics,Pune,3,22664.97,2025-10-20
+TXN00401,Dry Fruits 1kg,Groceries,Kolkata,22,996.66,2025-11-18
+TXN00402,Office Chair,Furniture,Pune,2,7474.42,2025-12-17
+TXN00403,Mixer Grinder,Home Appliances,Bengaluru,2,2926.7,2025-01-31
+TXN00404,Running Shoes,Clothing,Hyderabad,7,2989.55,2025-04-15
+TXN00405,Dry Fruits 1kg,Groceries,,6,1058.77,2025-06-13
+TXN00406,Women's Kurti,Clothing,Delhi,3,945.87,2025-09-21
+TXN00407,Air Purifier,Home Appliances,Jammu,1,11919.53,2025-05-17
+TXN00408,Washing Machine,Home Appliances,Pune,1,22064.7,2025-05-29
+TXN00409,Dumbbell Set,Sports,Hyderabad,7,3323.79,2025-03-23
+TXN00410,Tea 500g,Groceries,Jammu,,250.26,2025-03-23
+TXN00411,Basmati Rice 5kg,Groceries,Jammu,16,649.84,2025-06-07
+TXN00412,Laptop,Electronics,Jammu,1,59897.56,2025-09-16
+TXN00413,Washing Machine,Home Appliances,Mumbai,1,24400.05,2025-01-25
+TXN00414,Mixer Grinder,Home Appliances,Jammu,2,3262.41,2025-12-01
+TXN00415,Mixer Grinder,Home Appliances,Pune,3,2885.23,2025-02-25
+TXN00416,,Electronics,Hyderabad,3,6795.76,2025-07-26
+TXN00417,Smartphone,Electronics,Chennai,4,20025.09,2025-10-15
+TXN00418,Men's T-Shirt,Clothing,Jammu,9,573.67,2025-07-17
+TXN00419,Cricket Bat,Sports,Delhi,5,2343.14,2025-11-16
+TXN00420,Smart Watch,Electronics,Hyderabad,1,6362.07,2025-06-23
+TXN00421,Cricket Bat,Sports,Pune,3,2067.59,2025-09-18
+TXN00422,Basmati Rice 5kg,Groceries,Hyderabad,3,590.89,2025-03-12
+TXN00423,Yoga Mat,Sports,Bengaluru,8,802.09,2025-03-18
+TXN00424,Air Purifier,Home Appliances,Kolkata,3,11564.47,2025-07-21
+TXN00425,Tea 500g,Groceries,Jammu,12,260.38,2025-09-18
+TXN00426,Bookshelf,Furniture,Hyderabad,3,4607.8,2025-01-09
+TXN00427,Air Purifier,Home Appliances,Kolkata,3,11063.05,2025-08-02
+TXN00428,Yoga Mat,Sports,Chennai,1,814.49,2025-05-16
+TXN00429,Sofa Set,Furniture,Pune,1,38634.78,2025-03-29
+TXN00430,Smart Watch,Electronics,Delhi,2,5891.04,2025-12-25
+TXN00431,Refrigerator,Home Appliances,Bengaluru,1,27669.82,2025-08-03
+TXN00432,Denim Jeans,Clothing,Jammu,4,1472.13,2025-11-10
+TXN00433,Dumbbell Set,Sports,Chennai,1,3644.04,2025-09-23
+TXN00434,Cooking Oil 1L,Groceries,Pune,12,197.93,2025-09-02
+TXN00435,Air Purifier,Home Appliances,Hyderabad,1,11903.19,2025-09-30
+TXN00436,Cooking Oil 1L,Groceries,Kolkata,13,186.33,2025-12-15
+TXN00437,Dry Fruits 1kg,Groceries,Kolkata,17,1032.3,2025-05-07
+TXN00438,Cooking Oil 1L,Groceries,Kolkata,11,170.1,2025-06-02
+TXN00439,Bookshelf,Furniture,Hyderabad,1,4982.63,2025-09-08
+TXN00440,Winter Jacket,Clothing,Kolkata,6,3541.33,2025-05-21
+TXN00441,Headphones,Electronics,Hyderabad,4,1942.47,2025-07-22
+TXN00442,Cricket Bat,Sports,Delhi,3,2107.8,2025-05-28
+TXN00443,Men's T-Shirt,Clothing,Chennai,8,617.69,2025-09-03
+TXN00444,Refrigerator,Home Appliances,Kolkata,3,26718.34,2025-10-15
+TXN00445,Smart Watch,Electronics,Chennai,1,6650.38,2025-10-28
+TXN00446,Washing Machine,Home Appliances,Chennai,1,24815.2,2025-09-29
+TXN00447,Office Chair,Furniture,Hyderabad,1,6828.74,2025-07-31
+TXN00448,Bookshelf,Furniture,Mumbai,2,4416.52,2025-03-12
+TXN00449,Cooking Oil 1L,Groceries,Jammu,7,176.65,2025-09-01
+TXN00450,Office Chair,Furniture,Hyderabad,1,7883.87,2025-05-28
+TXN00451,Mixer Grinder,Home Appliances,Chennai,3,2917.86,2025-02-15
+TXN00452,Cooking Oil 1L,Groceries,Bengaluru,25,188.03,2025-01-20
+TXN00453,Denim Jeans,Clothing,Pune,3,1629.09,2025-01-19
+TXN00454,Yoga Mat,Sports,Mumbai,8,748.87,2025-05-29
+TXN00455,Laptop,Electronics,Hyderabad,3,55747.58,2025-02-24
+TXN00456,Mixer Grinder,Home Appliances,Jammu,2,3513.02,2025-10-06
+TXN00457,Smart Watch,Electronics,Hyderabad,4,6204.69,2025-02-27
+TXN00458,LED TV,Electronics,Mumbai,4,32949.03,2025-04-06
+TXN00459,Sofa Set,Furniture,Chennai,2,40209.83,2025-10-18
+TXN00460,LED TV,Electronics,Hyderabad,4,34092.73,2025-09-21
+TXN00461,Bluetooth Speaker,Electronics,Bengaluru,4,2584.63,2025-04-05
+TXN00462,Winter Jacket,Clothing,Kolkata,6,3803.99,2025-01-04
+TXN00463,Women's Kurti,Clothing,Hyderabad,4,889.42,2025-05-17
+TXN00464,Mixer Grinder,Home Appliances,Kolkata,3,3342.64,2025-01-06
+TXN00465,Office Chair,Furniture,Delhi,2,7789.15,2025-02-01
+TXN00466,Running Shoes,Clothing,Kolkata,5,2794.9,2025-12-18
+TXN00467,Bookshelf,Furniture,Hyderabad,1,4933.16,2025-06-01
+TXN00468,Dry Fruits 1kg,Groceries,Jammu,9,1038.21,2025-03-10
+TXN00469,Smart Watch,Electronics,Hyderabad,4,6822.06,2025-11-07
+TXN00470,Denim Jeans,Clothing,Chennai,9,1622.76,2025-10-03
+TXN00471,Cricket Bat,Sports,Delhi,4,2279.35,2025-11-02
+TXN00472,Basmati Rice 5kg,Groceries,Delhi,16,653.66,2025-07-05
+TXN00473,Tea 500g,Groceries,Chennai,5,237.21,2025-10-08
+TXN00474,Tea 500g,Groceries,Jammu,19,241.79,2025-06-17
+TXN00475,Headphones,Electronics,Delhi,2,1878.09,2025-09-08
+TXN00476,Basmati Rice 5kg,Groceries,Bengaluru,16,690.13,2025-08-21
+TXN00477,Basmati Rice 5kg,Groceries,Jammu,15,644.38,2025-01-30
+TXN00478,Study Table,Furniture,Kolkata,2,6476.87,2025-07-22
+TXN00479,Football,Sports,Delhi,1,681.95,2025-10-24
+TXN00480,Smartphone,Electronics,Mumbai,4,21315.93,2025-02-02
+TXN00481,Bluetooth Speaker,Electronics,Bengaluru,4,2265.87,2025-07-29
+TXN00482,Cricket Bat,Sports,Pune,3,2316.96,2025-11-27
+TXN00483,Men's T-Shirt,Clothing,Pune,7,592.83,2025-07-13
+TXN00484,Bluetooth Speaker,Electronics,Delhi,2,2576.77,2025-06-28
+TXN00485,LED TV,Electronics,Mumbai,4,32184.59,2025-04-25
+TXN00486,Cricket Bat,Sports,Pune,1,2410.54,2025-08-26
+TXN00487,Cooking Oil 1L,Groceries,Jammu,14,191.64,2025-05-07
+TXN00488,Men's T-Shirt,Clothing,Mumbai,3,572.12,2025-02-27
+TXN00489,Yoga Mat,Sports,Chennai,7,817.36,2025-01-09
+TXN00490,Refrigerator,Home Appliances,Jammu,1,25765.02,2025-01-18
+TXN00491,Dry Fruits 1kg,Groceries,Chennai,23,1144.72,2025-01-25
+TXN00492,Sofa Set,Furniture,Chennai,1,37257.22,2025-04-30
+TXN00493,Cricket Bat,Sports,Chennai,1,2041.66,2025-05-29
+TXN00494,Football,Sports,Hyderabad,6,660.07,2025-12-11
+TXN00495,Washing Machine,Home Appliances,Chennai,2,25806.04,2025-12-05
+TXN00496,Denim Jeans,Clothing,Bengaluru,5,1431.59,2025-10-13
+TXN00497,Office Chair,Furniture,Mumbai,3,7390.8,2025-09-11
+TXN00498,Men's T-Shirt,Clothing,Pune,7,633.24,2025-06-13
+TXN00499,Denim Jeans,Clothing,Jammu,3,1439.01,2025-04-05
+TXN00500,Washing Machine,Home Appliances,Bengaluru,1,23043.53,2025-12-29
+TXN00501,Yoga Mat,Sports,Pune,8,865.28,2025-10-15
+TXN00502,Denim Jeans,Clothing,Chennai,9,1507.99,2025-07-18
+TXN00503,Microwave Oven,Home Appliances,Jammu,1,9177.5,2025-02-10
+TXN00504,Dumbbell Set,Sports,Mumbai,6,3214.72,2025-04-08
+TXN00505,Microwave Oven,Home Appliances,Mumbai,2,9829.98,2025-11-05
+TXN00506,Dumbbell Set,Sports,Chennai,2,3281.71,2025-10-28
+TXN00507,Winter Jacket,Clothing,Kolkata,4,3757.56,2025-06-20
+TXN00508,Laptop,Electronics,Jammu,2,59808.76,2025-03-02
+TXN00509,Washing Machine,Home Appliances,Pune,3,24501.13,2025-04-15
+TXN00510,Washing Machine,Home Appliances,Pune,3,23143.75,2025-05-25
+TXN00511,Running Shoes,Clothing,Kolkata,9,3088.2,2025-06-07
+TXN00512,Men's T-Shirt,Clothing,Delhi,9,644.86,2025-08-27
+TXN00513,Yoga Mat,Sports,Chennai,8,840.81,2025-06-13
+TXN00514,Men's T-Shirt,Clothing,Chennai,6,588.69,2025-10-16
+TXN00515,Sofa Set,Furniture,Pune,1,34323.27,2025-10-11
+TXN00516,Mixer Grinder,Home Appliances,Pune,1,3005.56,2025-04-28
+TXN00517,Tea 500g,Groceries,Hyderabad,9,259.96,2025-12-02
+TXN00518,Microwave Oven,Home Appliances,Jammu,2,10386.37,2025-11-25
+TXN00519,Running Shoes,Clothing,Bengaluru,3,3138.62,2025-06-30
+TXN00520,Smart Watch,Electronics,Mumbai,4,6089.26,2025-10-05
+TXN00521,Basmati Rice 5kg,Groceries,Mumbai,3,694.08,2025-02-08
+TXN00522,Cricket Bat,Sports,Chennai,1,2161.45,2025-11-19
+TXN00523,Bluetooth Speaker,Electronics,Jammu,2,2254.57,2025-09-16
+TXN00524,Men's T-Shirt,Clothing,Jammu,1,613.12,2025-12-08
+TXN00525,Study Table,Furniture,Pune,2,5599.51,2025-09-30
+TXN00526,Laptop,Electronics,Kolkata,1,55323.59,2025-05-21
+TXN00527,Laptop,Electronics,Delhi,4,58367.84,2025-04-02
+TXN00528,Headphones,Electronics,Kolkata,2,1706.75,2025-11-14
+TXN00529,Football,Sports,Delhi,6,619.75,2025-07-23
+TXN00530,Men's T-Shirt,Clothing,Chennai,7,594.09,2025-05-05
+TXN00531,Mixer Grinder,Home Appliances,Mumbai,3,,2025-02-11
+TXN00532,Bluetooth Speaker,Electronics,Jammu,4,2439.63,2025-10-10
+TXN00533,Smartphone,Electronics,Jammu,1,22892.52,2025-02-12
+TXN00534,Dumbbell Set,Sports,Delhi,7,3601.44,2025-06-19
+TXN00535,Basmati Rice 5kg,Groceries,Jammu,3,614.87,2025-12-21
+TXN00536,Microwave Oven,Home Appliances,Kolkata,1,10305.9,2025-12-17
+TXN00537,Cooking Oil 1L,Groceries,Hyderabad,20,185.69,2025-04-02
+TXN00538,Laptop,Electronics,Pune,2,55957.4,2025-12-31
+TXN00539,Bluetooth Speaker,Electronics,Pune,3,2331.23,2025-05-04
+TXN00540,Study Table,Furniture,Delhi,3,5991.35,2025-03-13
+TXN00541,Basmati Rice 5kg,Groceries,Delhi,25,711.66,2025-01-28
+TXN00542,Denim Jeans,Clothing,Pune,4,1600.53,2025-06-24
+TXN00543,Cricket Bat,Sports,Jammu,6,1993.04,2025-05-20
+TXN00544,Winter Jacket,Clothing,Pune,4,3398.1,2025-07-12
+TXN00545,LED TV,Electronics,Kolkata,4,29348.44,2025-11-13
+TXN00546,Yoga Mat,Sports,Kolkata,4,833.05,2025-02-12
+TXN00547,Smart Watch,Electronics,Bengaluru,4,6775.18,2025-11-21
+TXN00548,Sofa Set,Furniture,Delhi,2,36606.75,2025-02-24
+TXN00549,Laptop,Electronics,Delhi,3,54392.09,2025-05-19
+TXN00550,Smart Watch,Electronics,Pune,1,6093.61,2025-08-18
+TXN00551,Headphones,Electronics,Delhi,1,1652.26,2025-10-11
+TXN00552,Dry Fruits 1kg,Groceries,Mumbai,21,1162.58,2025-07-17
+TXN00553,Mixer Grinder,Home Appliances,Chennai,2,3128.19,2025-02-13
+TXN00554,Tea 500g,Groceries,Bengaluru,18,242.82,2025-07-14
+TXN00555,Smart Watch,Electronics,Bengaluru,3,6241.47,2025-09-10
+TXN00556,Bluetooth Speaker,Electronics,Kolkata,2,2467.34,2025-08-04
+TXN00557,Winter Jacket,Clothing,Jammu,2,3401.82,2025-05-07
+TXN00558,Dry Fruits 1kg,Groceries,Bengaluru,21,1033.02,2025-02-24
+TXN00559,Mixer Grinder,Home Appliances,Pune,1,3487.25,2025-06-20
+TXN00560,Yoga Mat,Sports,Bengaluru,6,789.45,2025-08-09
+TXN00561,Mixer Grinder,Home Appliances,Chennai,2,3266.06,2025-12-22
+TXN00562,Winter Jacket,Clothing,Hyderabad,6,3273.41,2025-07-23
+TXN00563,,Home Appliances,Chennai,3,3324.77,2025-09-09
+TXN00564,Air Purifier,Home Appliances,Hyderabad,2,11472.72,2025-07-21
+TXN00565,Headphones,Electronics,Bengaluru,2,1833.2,2025-10-07
+TXN00566,Study Table,Furniture,Chennai,3,5613.38,2025-08-25
+TXN00567,Running Shoes,Clothing,Pune,5,3197.7,2025-02-05
+TXN00568,Study Table,Furniture,Chennai,2,5752.58,2025-06-05
+TXN00569,Microwave Oven,Home Appliances,Pune,3,8842.87,2025-08-05
+TXN00570,Bluetooth Speaker,Electronics,Pune,4,2745.35,2025-09-03
+TXN00571,Cooking Oil 1L,Groceries,Pune,18,195.25,2025-12-21
+TXN00572,Cooking Oil 1L,Groceries,Delhi,3,190.47,2025-07-04
+TXN00573,Headphones,Electronics,,2,1856.74,2025-07-01
+TXN00574,Office Chair,Furniture,Pune,3,6816.45,2025-11-27
+TXN00575,Cricket Bat,Sports,Delhi,6,2404.92,2025-08-09
+TXN00576,Laptop,Electronics,Chennai,1,52346.12,2025-09-19
+TXN00577,Running Shoes,Clothing,Bengaluru,6,2933.7,2025-12-14
+TXN00578,Men's T-Shirt,Clothing,Pune,1,596.94,2025-06-01
+TXN00579,Bluetooth Speaker,Electronics,Hyderabad,1,2665.66,2025-03-14
+TXN00580,Mixer Grinder,Home Appliances,Jammu,2,3171.41,2025-04-16
+TXN00581,Men's T-Shirt,Clothing,Jammu,8,550.8,2025-12-23
+TXN00582,Air Purifier,Home Appliances,Delhi,1,11520.63,2025-12-30
+TXN00583,Laptop,Electronics,Bengaluru,3,56627.67,2025-12-13
+TXN00584,Sofa Set,Furniture,Bengaluru,1,38121.55,2025-10-10
+TXN00585,Air Purifier,Home Appliances,Chennai,3,11823.29,2025-08-25
+TXN00586,Yoga Mat,Sports,Pune,7,819.74,2025-04-06
+TXN00587,Women's Kurti,Clothing,Jammu,1,941.68,2025-04-12
+TXN00588,Tea 500g,Groceries,Chennai,15,254.22,2025-12-27
+TXN00589,Refrigerator,Home Appliances,Delhi,2,29413.02,2025-02-02
+TXN00590,Yoga Mat,Sports,Jammu,3,777.55,2025-04-11
+TXN00591,Headphones,Electronics,Hyderabad,3,1861.45,2025-09-08
+TXN00592,Dry Fruits 1kg,Groceries,Delhi,14,1124.49,2025-10-28
+TXN00593,Men's T-Shirt,Clothing,Bengaluru,6,640.39,2025-11-13
+TXN00594,Football,Sports,Delhi,5,704.43,2025-10-30
+TXN00595,Study Table,Furniture,Kolkata,1,5968.35,2025-05-03
+TXN00596,Headphones,Electronics,Pune,2,1754.39,2025-03-14
+TXN00597,Denim Jeans,Clothing,Pune,10,1390.43,2025-07-16
+TXN00598,LED TV,Electronics,Bengaluru,4,32867.21,2025-12-22
+TXN00599,Cooking Oil 1L,Groceries,Bengaluru,7,179.63,2025-03-13
+TXN00600,Air Purifier,Home Appliances,Mumbai,2,12286.58,2025-07-03
+TXN00601,Winter Jacket,Clothing,Jammu,,3285.65,2025-07-16
+TXN00602,Denim Jeans,Clothing,Jammu,8,1473.71,2025-08-16
+TXN00603,LED TV,Electronics,Kolkata,1,32418.55,2025-04-23
+TXN00604,Smartphone,Electronics,Bengaluru,3,20789.31,2025-05-28
+TXN00605,Cricket Bat,Sports,Delhi,8,2228.89,2025-09-11
+TXN00606,Tea 500g,Groceries,Hyderabad,5,247.93,2025-10-06
+TXN00607,Cooking Oil 1L,Groceries,Chennai,3,189.36,2025-08-14
+TXN00608,Denim Jeans,Clothing,Chennai,2,1569.75,2025-12-01
+TXN00609,Mixer Grinder,Home Appliances,Delhi,1,3167.83,2025-06-28
+TXN00610,Running Shoes,Clothing,Chennai,2,3164.32,2025-05-02
+TXN00611,Yoga Mat,Sports,Pune,6,856.7,2025-11-09
+TXN00612,LED TV,Electronics,Mumbai,2,33823.04,2025-04-16
+TXN00613,Tea 500g,Groceries,Bengaluru,13,261.68,2025-11-02
+TXN00614,Air Purifier,Home Appliances,Kolkata,3,11502.32,2025-10-21
+TXN00615,Dumbbell Set,Sports,Mumbai,2,3244.91,2025-07-30
+TXN00616,Microwave Oven,Home Appliances,Chennai,3,8791.09,2025-03-09
+TXN00617,Smart Watch,Electronics,Pune,3,6927.03,2025-12-13
+TXN00618,Winter Jacket,Clothing,Pune,3,3553.18,2025-05-18
+TXN00619,Women's Kurti,Clothing,Pune,8,822.68,2025-02-17
+TXN00620,Basmati Rice 5kg,Groceries,Jammu,25,621.17,2025-07-08
+TXN00621,Winter Jacket,Clothing,Jammu,6,3556.35,2025-02-17
+TXN00622,Office Chair,Furniture,Pune,3,7795.93,2025-02-02
+TXN00623,Refrigerator,Home Appliances,Kolkata,2,29819.15,2025-09-11
+TXN00624,Air Purifier,Home Appliances,Bengaluru,2,11610.61,2025-10-23
+TXN00625,Tea 500g,Groceries,Mumbai,17,274.99,2025-12-16
+TXN00626,Smartphone,Electronics,Mumbai,1,22555.19,2025-08-24
+TXN00627,Headphones,Electronics,Pune,2,1778.86,2025-01-01
+TXN00628,Refrigerator,Home Appliances,Kolkata,3,30292.68,2025-11-29
+TXN00629,LED TV,Electronics,Kolkata,3,29397.38,2025-07-04
+TXN00630,Bluetooth Speaker,Electronics,Bengaluru,3,2582.25,2025-11-29
+TXN00631,Smartphone,Electronics,Chennai,4,22552.66,2025-12-25
+TXN00632,Denim Jeans,Clothing,Chennai,2,1560.07,2025-01-01
+TXN00633,Winter Jacket,Clothing,Jammu,2,3241.96,2025-04-26
+TXN00634,Laptop,Electronics,Pune,1,57151.57,2025-03-03
+TXN00635,Bookshelf,Furniture,Pune,1,4778.59,2025-04-28
+TXN00636,Bluetooth Speaker,Electronics,Kolkata,1,2301.6,2025-07-08
+TXN00637,Smart Watch,Electronics,Bengaluru,4,6855.5,2025-03-10
+TXN00638,Bluetooth Speaker,Electronics,Jammu,1,2555.16,2025-03-26
+TXN00639,Men's T-Shirt,Clothing,Pune,4,614.34,2025-03-19
+TXN00640,Dry Fruits 1kg,Groceries,Delhi,23,1087.32,2025-04-22
+TXN00641,Headphones,Electronics,Pune,2,1890.88,2025-10-29
+TXN00642,Men's T-Shirt,Clothing,Chennai,7,576.78,2025-03-13
+TXN00643,Microwave Oven,Home Appliances,Kolkata,3,8710.07,2025-10-11
+TXN00644,Cricket Bat,Sports,Kolkata,1,2353.07,2025-12-04
+TXN00645,Refrigerator,Home Appliances,Pune,3,28598.79,2025-04-07
+TXN00646,Mixer Grinder,Home Appliances,Jammu,3,2914.92,2025-05-03
+TXN00647,Women's Kurti,Clothing,Delhi,2,852.45,2025-11-23
+TXN00648,Basmati Rice 5kg,Groceries,Bengaluru,2,713.29,2025-06-12
+TXN00649,Women's Kurti,Clothing,Bengaluru,10,884.77,2025-10-07
+TXN00650,Cricket Bat,Sports,Mumbai,8,2399.96,2025-02-07
+TXN00651,Tea 500g,Groceries,Mumbai,4,234.72,2025-04-21
+TXN00652,Smartphone,Electronics,Pune,4,22029.09,2025-11-18
+TXN00653,Denim Jeans,Clothing,Bengaluru,7,1373.81,2025-10-02
+TXN00654,Microwave Oven,Home Appliances,Chennai,1,9138.82,2025-09-19
+TXN00655,Yoga Mat,Sports,Delhi,3,804.82,2025-07-20
+TXN00656,Mixer Grinder,Home Appliances,Mumbai,3,3159.99,2025-05-03
+TXN00657,Washing Machine,Home Appliances,Jammu,1,26038.21,2025-03-01
+TXN00658,Dry Fruits 1kg,Groceries,Bengaluru,21,1002.11,2025-12-08
+TXN00659,Headphones,Electronics,Mumbai,1,1874.84,2025-12-26
+TXN00660,LED TV,Electronics,Kolkata,4,34899.3,2025-09-25
+TXN00661,LED TV,Electronics,Delhi,3,29612.36,2025-05-18
+TXN00662,Cricket Bat,Sports,Kolkata,1,2127.4,2025-08-08
+TXN00663,Basmati Rice 5kg,Groceries,Delhi,4,619.18,2025-10-23
+TXN00664,Winter Jacket,Clothing,Jammu,8,3506.55,2025-01-29
+TXN00665,Dumbbell Set,Sports,Delhi,3,3407.38,2025-05-11
+TXN00666,Tea 500g,Groceries,Mumbai,23,271.58,2025-04-27
+TXN00667,Smartphone,Electronics,Hyderabad,1,20876.03,2025-08-30
+TXN00668,Women's Kurti,Clothing,Pune,3,841.28,2025-01-19
+TXN00669,Washing Machine,Home Appliances,Kolkata,2,22791.66,2025-06-13
+TXN00670,Football,Sports,Mumbai,2,659.3,2025-03-03
+TXN00671,LED TV,Electronics,Pune,2,33947.76,2025-01-24
+TXN00672,Bluetooth Speaker,Electronics,Hyderabad,4,2683.02,2025-06-09
+TXN00673,Bluetooth Speaker,Electronics,Kolkata,4,2253.98,2025-04-13
+TXN00674,Tea 500g,Groceries,Jammu,11,272.46,2025-05-05
+TXN00675,Men's T-Shirt,Clothing,Chennai,10,655.53,2025-04-11
+TXN00676,Smart Watch,Electronics,Chennai,1,7062.12,2025-01-13
+TXN00677,Cooking Oil 1L,Groceries,Mumbai,13,184.89,2025-12-22
+TXN00678,Air Purifier,Home Appliances,Kolkata,1,12621.43,2025-07-12
+TXN00679,Headphones,Electronics,Pune,2,1810.73,2025-05-02
+TXN00680,Winter Jacket,Clothing,Kolkata,1,3829.7,2025-03-14
+TXN00681,Bluetooth Speaker,Electronics,Pune,1,2710.64,2025-09-24
+TXN00682,Bookshelf,Furniture,Delhi,2,4760.12,2025-02-13
+TXN00683,Basmati Rice 5kg,Groceries,Delhi,6,667.84,2025-07-21
+TXN00684,Tea 500g,Groceries,Bengaluru,20,237.24,2025-12-06
+TXN00685,Washing Machine,Home Appliances,Pune,2,22852.76,2025-06-11
+TXN00686,Bookshelf,Furniture,Kolkata,3,,2025-08-20
+TXN00687,Washing Machine,Home Appliances,Delhi,1,26129.06,2025-03-11
+TXN00688,Smart Watch,Electronics,Hyderabad,1,6063.69,2025-08-27
+TXN00689,Denim Jeans,Clothing,Jammu,2,1509.77,2025-04-17
+TXN00690,Mixer Grinder,Home Appliances,Delhi,2,3049.61,2025-03-03
+TXN00691,LED TV,Electronics,Mumbai,3,34088.87,2025-12-23
+TXN00692,Refrigerator,Home Appliances,Chennai,2,26030.61,2025-12-31
+TXN00693,Men's T-Shirt,Clothing,Kolkata,7,600.61,2025-12-13
+TXN00694,Microwave Oven,Home Appliances,Jammu,1,8609.06,2025-07-27
+TXN00695,Cooking Oil 1L,Groceries,Jammu,25,181.8,2025-02-18
+TXN00696,Headphones,Electronics,Chennai,2,1663.72,2025-02-01
+TXN00697,Smart Watch,Electronics,Delhi,2,6920.78,2025-07-10
+TXN00698,Tea 500g,Groceries,Mumbai,20,247.46,2025-02-08
+TXN00699,Bluetooth Speaker,Electronics,Bengaluru,2,2701.25,2025-08-16
+TXN00700,Bluetooth Speaker,Electronics,Mumbai,3,2311.26,2025-08-25
+TXN00701,LED TV,Electronics,Jammu,4,34058.79,2025-07-22
+TXN00702,Laptop,Electronics,Hyderabad,4,57015.34,2025-03-30
+TXN00703,Refrigerator,Home Appliances,Bengaluru,1,26739.9,2025-08-17
+TXN00704,Smartphone,Electronics,Pune,2,22648.02,2025-09-13
+TXN00705,Cooking Oil 1L,Groceries,Pune,17,164.2,2025-05-24
+TXN00706,Smart Watch,Electronics,Chennai,4,6109.3,2025-09-27
+TXN00707,Office Chair,Furniture,Hyderabad,3,7942.27,2025-07-15
+TXN00708,Winter Jacket,Clothing,Hyderabad,9,3695.95,2025-06-26
+TXN00709,Women's Kurti,Clothing,Chennai,5,841.43,2025-06-13
+TXN00710,Laptop,Electronics,Hyderabad,3,50144.5,2025-08-30
+TXN00711,Cricket Bat,Sports,Chennai,4,2408.55,2025-02-21
+TXN00712,Study Table,Furniture,Chennai,1,5910.49,2025-01-29
+TXN00713,Tea 500g,Groceries,Bengaluru,14,252.45,2025-03-30
+TXN00714,Washing Machine,Home Appliances,Hyderabad,3,23126.42,2025-12-24
+TXN00715,Tea 500g,Groceries,Bengaluru,2,270.58,2025-06-30
+TXN00716,Tea 500g,Groceries,Kolkata,8,277.51,2025-09-10
+TXN00717,LED TV,Electronics,Chennai,4,29042.97,2025-01-29
+TXN00718,Dry Fruits 1kg,Groceries,Mumbai,9,994.38,2025-09-02
+TXN00719,Air Purifier,Home Appliances,Hyderabad,3,11283.51,2025-03-08
+TXN00720,Bookshelf,Furniture,Mumbai,1,5202.03,2025-06-15
+TXN00721,Laptop,Electronics,Delhi,,55952.7,2025-03-14
+TXN00722,Dumbbell Set,Sports,Pune,6,3822.39,2025-07-11
+TXN00723,Tea 500g,Groceries,Bengaluru,5,251.5,2025-06-15
+TXN00724,LED TV,Electronics,Hyderabad,4,33867.79,2025-09-07
+TXN00725,LED TV,Electronics,Bengaluru,3,30228.72,2025-10-29
+TXN00726,Women's Kurti,Clothing,Bengaluru,5,941.07,2025-05-31
+TXN00727,LED TV,Electronics,Pune,1,34872.24,2025-10-21
+TXN00728,Dumbbell Set,Sports,Chennai,1,3277.46,2025-06-12
+TXN00729,Office Chair,Furniture,Bengaluru,3,6906.17,2025-09-12
+TXN00730,Air Purifier,Home Appliances,Hyderabad,3,10986.74,2025-06-27
+TXN00731,LED TV,Electronics,Hyderabad,1,34058.64,2025-12-10
+TXN00732,Running Shoes,Clothing,Delhi,1,2858.17,2025-05-08
+TXN00733,Men's T-Shirt,Clothing,Mumbai,5,633.38,2025-01-01
+TXN00734,Women's Kurti,Clothing,Pune,8,940.82,2025-03-27
+TXN00735,Winter Jacket,Clothing,Delhi,7,3394.89,2025-07-12
+TXN00736,Football,Sports,Chennai,8,687.53,2025-10-23
+TXN00737,LED TV,Electronics,Kolkata,4,29271.74,2025-01-18
+TXN00738,Laptop,Electronics,Delhi,3,52372.4,2025-02-23
+TXN00739,Air Purifier,Home Appliances,Delhi,1,12931.04,2025-03-24
+TXN00740,Cooking Oil 1L,Groceries,Jammu,4,174.17,2025-11-11
+TXN00741,Bookshelf,Furniture,Bengaluru,1,4734.07,2025-12-01
+TXN00742,Dry Fruits 1kg,Groceries,Hyderabad,15,1024.56,2025-02-21
+TXN00743,Refrigerator,Home Appliances,Kolkata,1,27491.97,2025-10-11
+TXN00744,Study Table,Furniture,Mumbai,-2,5948.78,2025-02-19
+TXN00745,Women's Kurti,Clothing,Bengaluru,10,907.93,2025-09-09
+TXN00746,Smartphone,Electronics,Kolkata,3,19816.79,2025-02-14
+TXN00747,Football,Sports,Chennai,8,610.96,2025-01-14
+TXN00748,LED TV,Electronics,Delhi,3,35053.17,2025-08-31
+TXN00749,Mixer Grinder,Home Appliances,Kolkata,2,3181.4,2025-12-05
+TXN00750,Bluetooth Speaker,Electronics,Hyderabad,4,2342.44,2025-07-15
+TXN00751,LED TV,Electronics,Jammu,4,29085.55,2025-08-14
+TXN00752,Microwave Oven,Home Appliances,Mumbai,1,10140.45,2025-10-16
+TXN00753,Smart Watch,Electronics,Pune,1,5961.42,2025-06-26
+TXN00754,Cricket Bat,Sports,Pune,4,2223.58,2025-07-18
+TXN00755,,Groceries,Chennai,23,193.21,2025-09-01
+TXN00756,Winter Jacket,Clothing,Bengaluru,5,3204.35,2025-01-18
+TXN00757,Headphones,Electronics,Chennai,4,1682.24,2025-03-27
+TXN00758,Yoga Mat,Sports,Delhi,4,739.26,2025-08-05
+TXN00759,Study Table,Furniture,Bengaluru,2,5830.38,2025-11-18
+TXN00760,Football,Sports,Delhi,5,626.57,2025-02-04
+TXN00761,Women's Kurti,Clothing,Kolkata,9,880.54,2025-06-16
+TXN00762,Basmati Rice 5kg,Groceries,Pune,16,704.23,2025-01-07
+TXN00763,Headphones,Electronics,Delhi,4,1673.87,2025-10-18
+TXN00764,Headphones,Electronics,Hyderabad,1,1902.87,2025-10-02
+TXN00765,Denim Jeans,Clothing,Jammu,5,1463.94,2025-09-06
+TXN00766,Smartphone,Electronics,Pune,2,21011.82,2025-03-15
+TXN00767,Smartphone,Electronics,Chennai,4,23714.13,2025-06-19
+TXN00768,Smartphone,Electronics,Mumbai,4,23851.67,2025-07-10
+TXN00769,Air Purifier,Home Appliances,Delhi,2,11546.28,2025-09-09
+TXN00770,Dumbbell Set,Sports,Hyderabad,4,3244.07,2025-08-15
+TXN00771,Microwave Oven,Home Appliances,Delhi,3,9341.87,2025-11-27
+TXN00772,Refrigerator,Home Appliances,Jammu,2,26383.79,2025-07-28
+TXN00773,Cricket Bat,Sports,Bengaluru,6,2341.25,2025-09-21
+TXN00774,Bluetooth Speaker,Electronics,Bengaluru,3,2604.78,2025-07-26
+TXN00775,Cricket Bat,Sports,Mumbai,1,2056.44,2025-04-13
+TXN00776,Washing Machine,Home Appliances,Chennai,1,23790.95,2025-07-04
+TXN00777,Microwave Oven,Home Appliances,Pune,2,10114.66,2025-09-16
+TXN00778,Office Chair,Furniture,Hyderabad,1,7771.76,2025-05-04
+TXN00779,Winter Jacket,Clothing,Hyderabad,10,3461.28,2025-08-31
+TXN00780,Men's T-Shirt,Clothing,Delhi,3,639.45,2025-05-13
+TXN00781,Mixer Grinder,Home Appliances,Chennai,1,3127.4,2025-03-25
+TXN00782,Dumbbell Set,Sports,Chennai,4,3603.17,2025-12-13
+TXN00783,Microwave Oven,Home Appliances,Mumbai,3,9328.06,2025-01-11
+TXN00784,Winter Jacket,Clothing,Mumbai,3,3602.13,2025-11-04
+TXN00785,Washing Machine,Home Appliances,Kolkata,2,24520.05,2025-06-06
+TXN00786,Denim Jeans,Clothing,Kolkata,7,1604.41,2025-08-24
+TXN00787,Refrigerator,Home Appliances,Pune,2,26892.01,2025-09-24
+TXN00788,Tea 500g,Groceries,Hyderabad,5,234.38,2025-12-06
+TXN00789,Cooking Oil 1L,Groceries,Kolkata,22,183.38,2025-05-25
+TXN00790,Study Table,Furniture,Kolkata,1,6177.36,2025-06-22
+TXN00791,Office Chair,Furniture,Kolkata,2,8042.24,2025-05-14
+TXN00792,Refrigerator,Home Appliances,Mumbai,1,28096.84,2025-05-04
+TXN00793,Yoga Mat,Sports,Bengaluru,7,824.65,2025-12-15
+TXN00794,Sofa Set,Furniture,Kolkata,1,39181.04,2025-06-01
+TXN00795,Denim Jeans,Clothing,Chennai,7,1465.5,2025-01-19
+TXN00796,Air Purifier,Home Appliances,Jammu,3,12512.09,2025-12-18
+TXN00797,Study Table,Furniture,Bengaluru,2,6209.07,2025-03-29
+TXN00798,Mixer Grinder,Home Appliances,Bengaluru,1,3181.3,2025-05-13
+TXN00799,,Furniture,Hyderabad,2,6391.5,2025-04-24
+TXN00800,Washing Machine,Home Appliances,Hyderabad,3,25782.87,2025-08-04
+TXN00801,Men's T-Shirt,Clothing,Delhi,5,609.25,2025-08-26
+TXN00802,Winter Jacket,Clothing,Delhi,1,3755.4,2025-10-26
+TXN00803,Winter Jacket,Clothing,Pune,4,3499.33,2025-12-15
+TXN00804,Basmati Rice 5kg,Groceries,Bengaluru,11,638.7,2025-03-19
+TXN00805,Refrigerator,Home Appliances,Jammu,2,27491.47,2025-10-19
+TXN00806,Smart Watch,Electronics,Delhi,3,6971.11,2025-04-03
+TXN00807,Winter Jacket,Clothing,Hyderabad,6,3590.7,2025-04-01
+TXN00808,Office Chair,Furniture,Chennai,1,6757.07,2025-05-21
+TXN00809,Cricket Bat,Sports,Jammu,3,2233.56,2025-03-23
+TXN00810,Yoga Mat,Sports,Pune,2,739.78,2025-08-11
+TXN00811,Women's Kurti,Clothing,Mumbai,7,982.67,2025-07-16
+TXN00812,Smartphone,Electronics,Hyderabad,2,23014.9,2025-01-08
+TXN00813,Cricket Bat,Sports,Chennai,4,1987.88,2025-01-03
+TXN00814,Washing Machine,Home Appliances,Bengaluru,3,25809.53,2025-06-09
+TXN00815,Headphones,Electronics,Bengaluru,4,1801.2,2025-06-06
+TXN00816,Bluetooth Speaker,Electronics,Jammu,1,2399.1,2025-05-29
+TXN00817,Sofa Set,Furniture,Pune,3,38732.41,2025-06-22
+TXN00818,Study Table,Furniture,Hyderabad,1,6004.99,2025-09-08
+TXN00819,Cricket Bat,Sports,Mumbai,4,2052.55,2025-07-26
+TXN00820,Washing Machine,Home Appliances,Chennai,1,25090.41,2025-03-09
+TXN00821,Sofa Set,Furniture,Delhi,1,38681.67,2025-03-28
+TXN00822,Men's T-Shirt,Clothing,Kolkata,1,584.05,2025-11-24
+TXN00823,Cricket Bat,Sports,Delhi,1,2241.33,2025-01-25
+TXN00824,Office Chair,Furniture,Pune,1,6822.35,2025-03-01
+TXN00825,Running Shoes,Clothing,Jammu,7,2773.23,2025-05-10
+TXN00826,Bookshelf,Furniture,Mumbai,1,4517.28,2025-12-18
+TXN00827,Mixer Grinder,Home Appliances,Kolkata,2,3303.47,2025-12-06
+TXN00828,Dry Fruits 1kg,Groceries,Delhi,21,1144.16,2025-08-03
+TXN00829,Basmati Rice 5kg,Groceries,Delhi,25,665.3,2025-05-25
+TXN00830,Yoga Mat,Sports,Chennai,2,798.64,2025-11-08
+TXN00831,Cricket Bat,Sports,Hyderabad,5,2345.86,2025-04-14
+TXN00832,Bookshelf,Furniture,Jammu,2,4603.54,2025-01-21
+TXN00833,Refrigerator,Home Appliances,Chennai,3,30425.5,2025-06-19
+TXN00834,Laptop,Electronics,Jammu,1,56887.96,2025-02-26
+TXN00835,Smart Watch,Electronics,Delhi,1,6863.38,2025-02-08
+TXN00836,Microwave Oven,Home Appliances,Kolkata,3,8989.2,2025-06-01
+TXN00837,Running Shoes,Clothing,Mumbai,1,2758.97,2025-03-31
+TXN00838,Dumbbell Set,Sports,Hyderabad,5,3402.15,2025-12-13
+TXN00839,Denim Jeans,Clothing,Mumbai,2,1377.58,2025-01-24
+TXN00840,Dumbbell Set,Sports,Hyderabad,3,3614.35,2025-03-29
+TXN00841,Men's T-Shirt,Clothing,Delhi,8,653.52,2025-05-18
+TXN00842,Men's T-Shirt,Clothing,Pune,6,561.01,2025-07-25
+TXN00843,Running Shoes,Clothing,Jammu,5,3200.36,2025-12-20
+TXN00844,Yoga Mat,Sports,Delhi,7,822.79,2025-03-27
+TXN00845,Smart Watch,Electronics,Delhi,1,7126.04,2025-03-23
+TXN00846,Denim Jeans,Clothing,Jammu,10,1493.81,2025-10-19
+TXN00847,LED TV,Electronics,Mumbai,4,33786.65,2025-11-10
+TXN00848,Dumbbell Set,Sports,Delhi,3,3488.16,2025-09-07
+TXN00849,Denim Jeans,Clothing,Hyderabad,8,1362.88,2025-05-14
+TXN00850,Laptop,Electronics,Hyderabad,2,,2025-12-09
+TXN00851,Basmati Rice 5kg,Groceries,Delhi,18,674.47,2025-11-13
+TXN00852,Denim Jeans,Clothing,Pune,4,1493.58,2025-12-06
+TXN00853,Smart Watch,Electronics,Jammu,1,5865.14,2025-03-22
+TXN00854,Dumbbell Set,Sports,Jammu,8,3758.59,2025-02-08
+TXN00855,Air Purifier,Home Appliances,Mumbai,1,11594.15,2025-05-23
+TXN00856,Basmati Rice 5kg,Groceries,Pune,9,656.56,2025-07-13
+TXN00857,Football,Sports,Jammu,4,595.25,2025-08-16
+TXN00858,Bluetooth Speaker,Electronics,Jammu,4,2473.53,2025-03-02
+TXN00859,Sofa Set,Furniture,Pune,3,34335.05,2025-07-26
+TXN00860,Smartphone,Electronics,Kolkata,1,23434.0,2025-11-06
+TXN00861,Basmati Rice 5kg,Groceries,Jammu,19,611.89,2025-12-10
+TXN00862,Air Purifier,Home Appliances,Jammu,2,12780.75,2025-04-25
+TXN00863,Air Purifier,Home Appliances,Jammu,3,12641.8,2025-11-04
+TXN00864,Bookshelf,Furniture,Delhi,3,4668.76,2025-08-20
+TXN00865,Headphones,Electronics,Kolkata,2,1620.79,2025-07-01
+TXN00866,Cooking Oil 1L,Groceries,Mumbai,18,175.46,2025-02-24
+TXN00867,LED TV,Electronics,Delhi,4,29698.87,2025-07-29
+TXN00868,Microwave Oven,Home Appliances,Pune,3,8922.25,2025-03-03
+TXN00869,Refrigerator,Home Appliances,Hyderabad,2,29817.5,2025-04-08
+TXN00870,Headphones,Electronics,Delhi,4,1636.74,2025-11-21
+TXN00871,Cricket Bat,Sports,Bengaluru,8,2181.25,2025-10-29
+TXN00872,Winter Jacket,Clothing,Pune,1,3520.25,2025-01-25
+TXN00873,Football,Sports,Bengaluru,8,705.17,2025-04-01
+TXN00874,Sofa Set,Furniture,Hyderabad,1,34987.01,2025-12-03
+TXN00875,Basmati Rice 5kg,Groceries,Chennai,14,639.43,2025-11-08
+TXN00876,Microwave Oven,Home Appliances,Jammu,2,10380.83,2025-05-31
+TXN00877,Yoga Mat,Sports,Kolkata,3,741.18,2025-11-05
+TXN00878,Football,Sports,Chennai,6,677.54,2025-10-11
+TXN00879,Refrigerator,Home Appliances,Hyderabad,1,28695.34,2025-05-29
+TXN00880,Study Table,Furniture,Bengaluru,1,6796.86,2025-11-29
+TXN00881,Basmati Rice 5kg,Groceries,Delhi,19,675.26,2025-06-15
+TXN00882,Cricket Bat,Sports,Pune,6,2227.4,2025-10-26
+TXN00883,Study Table,Furniture,Kolkata,3,6688.39,2025-10-01
+TXN00884,Dumbbell Set,Sports,Delhi,7,3715.81,2025-09-25
+TXN00885,Laptop,Electronics,Mumbai,4,51098.59,2025-12-10
+TXN00886,Refrigerator,Home Appliances,Kolkata,2,29401.04,2025-03-24
+TXN00887,Study Table,Furniture,Kolkata,2,5761.57,2025-02-01
+TXN00888,Refrigerator,Home Appliances,Delhi,3,25380.92,2025-08-20
+TXN00889,Dry Fruits 1kg,Groceries,Pune,23,1152.69,2025-04-25
+TXN00890,Washing Machine,Home Appliances,Kolkata,3,25364.67,2025-12-23
+TXN00891,Bookshelf,Furniture,Pune,3,4365.1,2025-07-15
+TXN00892,Denim Jeans,Clothing,Mumbai,6,1638.66,2025-01-28
+TXN00893,Sofa Set,Furniture,Chennai,2,35743.46,2025-08-15
+TXN00894,Office Chair,Furniture,Chennai,3,7814.32,2025-07-08
+TXN00895,Cricket Bat,Sports,Delhi,4,2109.44,2025-04-01
+TXN00896,LED TV,Electronics,Pune,2,33504.51,2025-03-03
+TXN00897,Smartphone,Electronics,Bengaluru,4,21028.09,2025-05-16
+TXN00898,LED TV,Electronics,Bengaluru,3,28836.13,2025-08-27
+TXN00899,Smartphone,Electronics,Mumbai,2,23885.96,2025-11-02
+TXN00900,Cricket Bat,Sports,Hyderabad,5,2195.84,2025-10-21
+TXN00901,Bluetooth Speaker,Electronics,Delhi,3,2512.7,2025-04-05
+TXN00902,Yoga Mat,Sports,Pune,3,785.57,2025-10-02
+TXN00903,Bluetooth Speaker,Electronics,Hyderabad,3,2360.6,2025-04-20
+TXN00904,Air Purifier,Home Appliances,Jammu,2,11504.58,2025-11-13
+TXN00905,Cooking Oil 1L,Groceries,Hyderabad,22,162.32,2025-12-09
+TXN00906,Running Shoes,Clothing,Chennai,4,3241.62,2025-11-11
+TXN00907,Smartphone,Electronics,Pune,3,21478.04,2025-02-28
+TXN00908,Microwave Oven,Home Appliances,Hyderabad,3,9925.55,2025-01-13
+TXN00909,Basmati Rice 5kg,Groceries,Kolkata,18,642.92,2025-01-23
+TXN00910,Office Chair,Furniture,Delhi,1,7230.47,2025-02-12
+TXN00911,LED TV,Electronics,Chennai,1,32812.37,2025-04-18
+TXN00912,Dumbbell Set,Sports,Pune,7,3734.97,2025-04-16
+TXN00913,Office Chair,Furniture,Mumbai,1,7870.34,2025-03-20
+TXN00914,Running Shoes,Clothing,Mumbai,6,2721.82,2025-02-07
+TXN00915,LED TV,Electronics,Chennai,3,32371.74,2025-10-22
+TXN00916,Microwave Oven,Home Appliances,Pune,2,9287.26,2025-11-19
+TXN00917,Denim Jeans,Clothing,Delhi,6,1354.16,2025-12-11
+TXN00918,Cooking Oil 1L,Groceries,Delhi,2,185.09,2025-11-13
+TXN00919,Cricket Bat,Sports,Hyderabad,1,2288.39,2025-02-07
+TXN00920,Basmati Rice 5kg,Groceries,Kolkata,5,622.68,2025-12-18
+TXN00921,Dry Fruits 1kg,Groceries,Pune,4,1051.93,2025-08-13
+TXN00922,Women's Kurti,Clothing,Chennai,1,894.32,2025-10-01
+TXN00923,Smart Watch,Electronics,Kolkata,4,6885.8,2025-10-07
+TXN00924,Office Chair,Furniture,Hyderabad,1,7197.08,2025-11-28
+TXN00925,Laptop,Electronics,Pune,2,50855.59,2025-01-03
+TXN00926,Cooking Oil 1L,Groceries,Chennai,19,196.09,2025-06-06
+TXN00927,Sofa Set,Furniture,Chennai,3,41066.95,2025-06-26
+TXN00928,Denim Jeans,Clothing,Chennai,9,1391.81,2025-04-05
+TXN00929,Dry Fruits 1kg,Groceries,Mumbai,10,1032.75,2025-04-03
+TXN00930,Dumbbell Set,Sports,Kolkata,8,3601.27,2025-02-07
+TXN00931,Study Table,Furniture,Jammu,1,5890.85,2025-04-12
+TXN00932,Air Purifier,Home Appliances,Chennai,2,11107.72,2025-12-02
+TXN00933,Headphones,Electronics,Hyderabad,3,1843.03,2025-04-10
+TXN00934,Winter Jacket,Clothing,Kolkata,8,3378.88,2025-12-04
+TXN00935,Bookshelf,Furniture,Hyderabad,3,4466.3,2025-10-18
+TXN00936,Yoga Mat,Sports,Mumbai,6,872.29,2025-03-28
+TXN00937,Air Purifier,Home Appliances,Pune,1,12685.58,2025-12-31
+TXN00938,Microwave Oven,Home Appliances,Jammu,2,8805.18,2025-06-19
+TXN00939,Running Shoes,Clothing,Jammu,8,2914.27,2025-06-06
+TXN00940,Cooking Oil 1L,Groceries,Delhi,5,168.33,2025-11-07
+TXN00941,Football,Sports,Chennai,5,696.63,2025-03-13
+TXN00942,Microwave Oven,Home Appliances,Delhi,3,,2025-02-09
+TXN00943,Laptop,Electronics,Pune,1,58439.07,2025-10-24
+TXN00944,Cricket Bat,Sports,Kolkata,4,2378.77,2025-10-10
+TXN00945,Cooking Oil 1L,Groceries,Hyderabad,19,179.0,2025-03-18
+TXN00946,Women's Kurti,Clothing,Kolkata,4,969.38,2025-10-29
+TXN00947,Smart Watch,Electronics,Pune,4,6501.46,2025-02-16
+TXN00948,Men's T-Shirt,Clothing,Bengaluru,9,540.37,2025-05-03
+TXN00949,Cricket Bat,Sports,Bengaluru,3,2176.34,2025-04-02
+TXN00950,Sofa Set,Furniture,Mumbai,3,37874.63,2025-07-03
+TXN00951,Washing Machine,Home Appliances,Hyderabad,2,22712.4,2025-05-16
+TXN00952,Washing Machine,Home Appliances,Hyderabad,1,24809.21,2025-09-23
+TXN00953,Women's Kurti,Clothing,Mumbai,8,974.14,2025-01-24
+TXN00954,Office Chair,Furniture,Kolkata,2,6904.84,2025-09-24
+TXN00955,Football,Sports,Bengaluru,5,660.22,2025-10-19
+TXN00956,Women's Kurti,Clothing,Delhi,7,874.78,2025-12-01
+TXN00957,Basmati Rice 5kg,Groceries,Pune,10,633.92,2025-04-25
+TXN00958,Men's T-Shirt,Clothing,Mumbai,6,597.43,2025-09-04
+TXN00959,Basmati Rice 5kg,Groceries,Delhi,6,642.19,2025-04-28
+TXN00960,Basmati Rice 5kg,Groceries,Bengaluru,22,621.51,2025-03-18
+TXN00961,LED TV,Electronics,Chennai,3,32652.93,2025-03-02
+TXN00962,Denim Jeans,Clothing,Jammu,6,1565.03,2025-09-04
+TXN00963,Winter Jacket,Clothing,Pune,4,3562.54,2025-11-28
+TXN00964,Laptop,Electronics,Bengaluru,2,49974.59,2025-10-21
+TXN00965,Smart Watch,Electronics,Mumbai,1,7008.04,2025-03-17
+TXN00966,LED TV,Electronics,Pune,3,34703.66,2025-09-22
+TXN00967,Dry Fruits 1kg,Groceries,Kolkata,20,1130.28,2025-12-05
+TXN00968,Bluetooth Speaker,Electronics,Jammu,2,2474.6,2025-08-30
+TXN00969,LED TV,Electronics,Bengaluru,2,34114.33,2025-11-04
+TXN00970,Yoga Mat,Sports,Kolkata,3,818.69,2025-09-19
+TXN00971,LED TV,Electronics,Delhi,3,34703.05,2025-11-02
+TXN00972,Washing Machine,Home Appliances,Mumbai,2,23450.22,2025-02-25
+TXN00973,Refrigerator,Home Appliances,Pune,3,30013.71,2025-09-16
+TXN00974,Football,Sports,Jammu,3,663.72,2025-04-01
+TXN00975,Dry Fruits 1kg,Groceries,Delhi,21,998.59,2025-09-30
+TXN00976,Bluetooth Speaker,Electronics,Mumbai,4,2579.7,2025-11-05
+TXN00977,Cricket Bat,Sports,Mumbai,7,2209.7,2025-07-09
+TXN00978,Bookshelf,Furniture,Pune,3,4731.8,2025-09-04
+TXN00979,Men's T-Shirt,Clothing,Delhi,10,635.49,2025-12-23
+TXN00980,Denim Jeans,Clothing,Delhi,3,1425.4,2025-04-30
+TXN00981,Mixer Grinder,Home Appliances,Kolkata,3,3441.13,2025-07-29
+TXN00982,Refrigerator,Home Appliances,Delhi,1,29171.23,2025-01-04
+TXN00983,Basmati Rice 5kg,Groceries,Hyderabad,2,633.75,2025-04-16
+TXN00984,Denim Jeans,Clothing,Kolkata,6,1381.05,2025-08-07
+TXN00985,Microwave Oven,Home Appliances,Kolkata,3,9354.77,2025-07-07
+TXN00986,Study Table,Furniture,Jammu,2,6516.17,2025-07-31
+TXN00987,LED TV,Electronics,Kolkata,3,32378.2,2025-09-05
+TXN00988,Mixer Grinder,Home Appliances,Pune,3,3100.39,2025-12-28
+TXN00989,Sofa Set,Furniture,Delhi,1,40697.99,2025-12-04
+TXN00990,Sofa Set,Furniture,Bengaluru,1,37594.12,2025-12-25
+TXN00991,Headphones,Electronics,Mumbai,2,1803.0,2025-06-23
+TXN00992,LED TV,Electronics,Delhi,4,34973.25,2025-01-03
+TXN00993,Football,Sports,Pune,3,646.32,2025-11-04
+TXN00994,Bluetooth Speaker,Electronics,Delhi,1,2381.55,2025-07-09
+TXN00995,Dry Fruits 1kg,Groceries,Kolkata,3,1149.39,2025-07-25
+TXN00996,Bookshelf,Furniture,Jammu,3,4375.16,2025-03-31
+TXN00997,Running Shoes,Clothing,Kolkata,1,2820.08,2025-12-03
+TXN00998,Refrigerator,Home Appliances,Chennai,1,29590.17,2025-09-19
+TXN00999,Dry Fruits 1kg,Groceries,Chennai,7,1138.29,2025-07-04
+TXN01000,Office Chair,Furniture,Kolkata,1,8213.47,2025-02-14
